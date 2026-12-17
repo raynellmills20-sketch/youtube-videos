@@ -9,3 +9,7 @@
   To use in Remotion, copy the audio + captions JSON into `public/` and load with `staticFile()`.
 - whisperX runs in its own Python 3.12 env `.venv-whisperx` (CPU, int8). English word timing uses `facebook/wav2vec2-base-960h` from Hugging Face. NLTK `punkt_tab` data is in `.venv-whisperx/nltk_data`.
 - ffmpeg is at `/usr/bin/ffmpeg`.
+- **Rendering in a Claude cloud session:** Remotion can't download its own browser there, and Google Fonts are blocked for the headless browser, so pass `--browser-executable=/opt/pw-browsers/chromium_headless_shell` to `npx remotion render`/`still`. Fonts live in `public/fonts/` and load with `@remotion/fonts` (works offline).
+
+## Videos
+- `BackTo1995` (`src/back-to-1995/`): "What If You Went Back to 1995 Knowing Every Invention of the Next 30 Years?" Script, ElevenLabs takes and whisperX timings are in `videos/01-back-to-1995/`; take A is used (`public/back-to-1995/voiceover.mp3`). Scene start frames in `BackTo1995.tsx` and beat times in `scenes.tsx` come from take A's word timings, so re-time them if the voiceover changes.
