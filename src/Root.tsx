@@ -1,12 +1,14 @@
 import { Composition, Folder, Still } from "remotion";
 import { BackTo1995 } from "./back-to-1995/BackTo1995";
 import { ThumbnailA, ThumbnailB } from "./back-to-1995/Thumbnail";
+import { ProfilePicture } from "./channel/ProfilePicture";
 import { Peasant1348 } from "./peasant-1348/Peasant1348";
 import { ThumbnailA as PeasantThumbA, ThumbnailB as PeasantThumbB } from "./peasant-1348/Thumbnail";
 import { TOTAL_FRAMES as PEASANT_FRAMES } from "./peasant-1348/timing";
 
 export const RemotionRoot: React.FC = () => {
   return (
+    <>
     <Folder name="Videos">
       <Composition
         id="BackTo1995"
@@ -22,5 +24,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="Peasant1348-ThumbnailA" component={PeasantThumbA} width={1280} height={720} />
       <Still id="Peasant1348-ThumbnailB" component={PeasantThumbB} width={1280} height={720} />
     </Folder>
+    <Still id="Channel-ProfilePicture" component={ProfilePicture} width={800} height={800} />
+    </>
   );
 };
