@@ -1,0 +1,86 @@
+[
+  {
+    "word": "Welcome",
+    "start": 0.031,
+    "end": 0.494,
+    "score": 0.875
+  },
+  {
+    "word": "to",
+    "start": 0.534,
+    "end": 0.655,
+    "score": 0.926
+  },
+  {
+    "word": "the",
+    "start": 0.695,
+    "end": 0.816,
+    "score": 0.876
+  },
+  {
+    "word": "channel.",
+    "start": 0.836,
+    "end": 1.218,
+    "score": 0.956
+  },
+  {
+    "word": "Today",
+    "start": 1.681,
+    "end": 2.003,
+    "score": 0.868
+  },
+  {
+    "word": "we",
+    "start": 2.043,
+    "end": 2.163,
+    "score": 0.986
+  },
+  {
+    "word": "are",
+    "start": 2.224,
+    "end": 2.324,
+    "score": 0.819
+  },
+  {
+    "word": "making",
+    "start": 2.345,
+    "end": 2.707,
+    "score": 0.858
+  },
+  {
+    "word": "videos",
+    "start": 2.807,
+    "end": 3.27,
+    "score": 0.67
+  },
+  {
+    "word": "with",
+    "start": 3.31,
+    "end": 3.471,
+    "score": 0.908
+  },
+  {
+    "word": "Remotion",
+    "start": 3.491,
+    "end": 4.034,
+    "score": 0.857
+  },
+  {
+    "word": "and",
+    "start": 4.276,
+    "end": 4.397,
+    "score": 0.864
+  },
+  {
+    "word": "Whisper",
+    "start": 4.477,
+    "end": 4.859,
+    "score": 0.771
+  },
+  {
+    "word": "X.",
+    "start": 4.96,
+    "end": 5.141,
+    "score": 0.905
+  }
+]
