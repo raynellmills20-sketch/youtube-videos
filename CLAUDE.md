@@ -13,3 +13,5 @@
 
 ## Videos
 - `BackTo1995` (`src/back-to-1995/`): "What If You Went Back to 1995 Knowing Every Invention of the Next 30 Years?" Script, ElevenLabs takes and whisperX timings are in `videos/01-back-to-1995/`; take A is used (`public/back-to-1995/voiceover.mp3`). Scene start frames in `BackTo1995.tsx` and beat times in `scenes.tsx` come from take A's word timings, so re-time them if the voiceover changes.
+- `Peasant1348` (`src/peasant-1348/`): "What If You Woke Up a Peasant in 1348, but Remembered Everything?" Script, takes, timings, thumbnails and upload text are in `videos/02-peasant-1348/`; take A is used (`public/peasant-1348/voiceover.mp3`). Scene start frames are in `timing.ts`; beats in `scenes.tsx` are written as voiceover seconds and converted with `local(scene)`. Reuses the UI kit and captions from `src/back-to-1995/`.
+- Thumbnails are Remotion Stills (`<Video>-ThumbnailA/B`, 1280×720), rendered with `npx remotion still`.

@@ -6,7 +6,7 @@ import { Blob, EraBackground, colors, fontFamily } from "./ui";
 // YouTube thumbnails: 1280x720. Pattern from the top outliers: one character with
 // an extreme expression, past and present in one frame, 1–3 huge words with a year.
 
-const BigText: React.FC<{
+export const BigText: React.FC<{
   readonly children: React.ReactNode;
   readonly size: number;
   readonly color?: string;
