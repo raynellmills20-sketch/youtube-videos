@@ -30,7 +30,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 /* Props used by the 1995 room                                         */
 /* ------------------------------------------------------------------ */
 
-const BeigePC: React.FC = () => (
+export const BeigePC: React.FC = () => (
   <svg width={420} height={380} viewBox="0 0 210 190">
     <rect x="20" y="10" width="170" height="130" rx="12" fill="#d9cba6" stroke="#8a7a55" strokeWidth={4} />
     <rect x="38" y="26" width="134" height="94" rx="6" fill="#1c3a2a" />
