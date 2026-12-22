@@ -43,14 +43,14 @@ import { local } from "./timing";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
-const useLocalSec = () => {
+export const useLocalSec = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   return frame / fps;
 };
 
 /** Shows its children between two scene-local times, with short fades. */
-const Phase: React.FC<{
+export const Phase: React.FC<{
   readonly from: number;
   readonly to?: number;
   readonly children: React.ReactNode;
@@ -64,7 +64,7 @@ const Phase: React.FC<{
   return <AbsoluteFill style={{ opacity }}>{children}</AbsoluteFill>;
 };
 
-const At: React.FC<{
+export const At: React.FC<{
   readonly x: number;
   readonly y: number;
   readonly children: React.ReactNode;
@@ -96,7 +96,7 @@ const PlagueBackground: React.FC<{ readonly strength?: number }> = ({ strength =
   );
 };
 
-const Label: React.FC<{ readonly children: React.ReactNode; readonly color?: string; readonly size?: number }> = ({
+export const Label: React.FC<{ readonly children: React.ReactNode; readonly color?: string; readonly size?: number }> = ({
   children,
   color = colors.yellow,
   size = 56,
@@ -116,7 +116,7 @@ const Label: React.FC<{ readonly children: React.ReactNode; readonly color?: str
   </div>
 );
 
-const SpeechBubble: React.FC<{ readonly children: React.ReactNode; readonly width?: number; readonly tail?: "left" | "right" }> = ({
+export const SpeechBubble: React.FC<{ readonly children: React.ReactNode; readonly width?: number; readonly tail?: "left" | "right" }> = ({
   children,
   width = 560,
   tail = "left",
@@ -152,7 +152,7 @@ const SpeechBubble: React.FC<{ readonly children: React.ReactNode; readonly widt
   </div>
 );
 
-const Arrow: React.FC<{ readonly width?: number; readonly color?: string; readonly flip?: boolean }> = ({
+export const Arrow: React.FC<{ readonly width?: number; readonly color?: string; readonly flip?: boolean }> = ({
   width = 160,
   color = colors.yellow,
   flip,
@@ -163,7 +163,7 @@ const Arrow: React.FC<{ readonly width?: number; readonly color?: string; readon
   </svg>
 );
 
-const CheckRow: React.FC<{ readonly at: number; readonly text: string; readonly kind?: "x" | "check" }> = ({
+export const CheckRow: React.FC<{ readonly at: number; readonly text: string; readonly kind?: "x" | "check" }> = ({
   at,
   text,
   kind = "check",

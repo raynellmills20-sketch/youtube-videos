@@ -1,0 +1,9410 @@
+{
+  "segments": [
+    {
+      "start": 0.071,
+      "end": 3.194,
+      "text": " You wake up and there's something new on your wrist.",
+      "words": [
+        {
+          "word": "You",
+          "start": 0.071,
+          "end": 0.191,
+          "score": 0.976
+        },
+        {
+          "word": "wake",
+          "start": 0.251,
+          "end": 0.471,
+          "score": 0.882
+        },
+        {
+          "word": "up",
+          "start": 0.591,
+          "end": 0.692,
+          "score": 0.824
+        },
+        {
+          "word": "and",
+          "start": 1.072,
+          "end": 1.232,
+          "score": 0.665
+        },
+        {
+          "word": "there's",
+          "start": 1.332,
+          "end": 1.592,
+          "score": 0.755
+        },
+        {
+          "word": "something",
+          "start": 1.652,
+          "end": 2.033,
+          "score": 0.791
+        },
+        {
+          "word": "new",
+          "start": 2.173,
+          "end": 2.433,
+          "score": 0.908
+        },
+        {
+          "word": "on",
+          "start": 2.513,
+          "end": 2.593,
+          "score": 0.823
+        },
+        {
+          "word": "your",
+          "start": 2.613,
+          "end": 2.773,
+          "score": 0.725
+        },
+        {
+          "word": "wrist.",
+          "start": 2.833,
+          "end": 3.194,
+          "score": 0.863
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 3.834,
+      "end": 7.417,
+      "text": "A small silver button and a note next to your bed.",
+      "words": [
+        {
+          "word": "A",
+          "start": 3.834,
+          "end": 3.874,
+          "score": 0.794
+        },
+        {
+          "word": "small",
+          "start": 4.014,
+          "end": 4.455,
+          "score": 0.85
+        },
+        {
+          "word": "silver",
+          "start": 4.655,
+          "end": 5.055,
+          "score": 0.74
+        },
+        {
+          "word": "button",
+          "start": 5.135,
+          "end": 5.456,
+          "score": 0.828
+        },
+        {
+          "word": "and",
+          "start": 6.016,
+          "end": 6.136,
+          "score": 0.715
+        },
+        {
+          "word": "a",
+          "start": 6.176,
+          "end": 6.216,
+          "score": 0.499
+        },
+        {
+          "word": "note",
+          "start": 6.276,
+          "end": 6.517,
+          "score": 0.642
+        },
+        {
+          "word": "next",
+          "start": 6.637,
+          "end": 6.837,
+          "score": 0.834
+        },
+        {
+          "word": "to",
+          "start": 6.857,
+          "end": 6.897,
+          "score": 0.768
+        },
+        {
+          "word": "your",
+          "start": 6.957,
+          "end": 7.097,
+          "score": 0.688
+        },
+        {
+          "word": "bed.",
+          "start": 7.137,
+          "end": 7.417,
+          "score": 0.813
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 8.018,
+      "end": 11.321,
+      "text": "It says, you can rewind one day of your life.",
+      "words": [
+        {
+          "word": "It",
+          "start": 8.018,
+          "end": 8.078,
+          "score": 0.999
+        },
+        {
+          "word": "says,",
+          "start": 8.138,
+          "end": 8.418,
+          "score": 0.812
+        },
+        {
+          "word": "you",
+          "start": 9.019,
+          "end": 9.159,
+          "score": 0.818
+        },
+        {
+          "word": "can",
+          "start": 9.179,
+          "end": 9.339,
+          "score": 0.877
+        },
+        {
+          "word": "rewind",
+          "start": 9.399,
+          "end": 9.92,
+          "score": 0.715
+        },
+        {
+          "word": "one",
+          "start": 10.24,
+          "end": 10.36,
+          "score": 0.627
+        },
+        {
+          "word": "day",
+          "start": 10.44,
+          "end": 10.68,
+          "score": 0.841
+        },
+        {
+          "word": "of",
+          "start": 10.74,
+          "end": 10.8,
+          "score": 0.778
+        },
+        {
+          "word": "your",
+          "start": 10.84,
+          "end": 11.0,
+          "score": 0.795
+        },
+        {
+          "word": "life.",
+          "start": 11.061,
+          "end": 11.321,
+          "score": 0.836
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 11.941,
+      "end": 15.584,
+      "text": "Press the button and the day starts again from the moment you woke up.",
+      "words": [
+        {
+          "word": "Press",
+          "start": 11.941,
+          "end": 12.181,
+          "score": 0.829
+        },
+        {
+          "word": "the",
+          "start": 12.201,
+          "end": 12.282,
+          "score": 0.853
+        },
+        {
+          "word": "button",
+          "start": 12.322,
+          "end": 12.622,
+          "score": 0.761
+        },
+        {
+          "word": "and",
+          "start": 12.942,
+          "end": 13.042,
+          "score": 0.796
+        },
+        {
+          "word": "the",
+          "start": 13.062,
+          "end": 13.162,
+          "score": 0.832
+        },
+        {
+          "word": "day",
+          "start": 13.222,
+          "end": 13.403,
+          "score": 0.741
+        },
+        {
+          "word": "starts",
+          "start": 13.483,
+          "end": 13.783,
+          "score": 0.822
+        },
+        {
+          "word": "again",
+          "start": 13.863,
+          "end": 14.163,
+          "score": 0.779
+        },
+        {
+          "word": "from",
+          "start": 14.263,
+          "end": 14.403,
+          "score": 0.714
+        },
+        {
+          "word": "the",
+          "start": 14.443,
+          "end": 14.544,
+          "score": 0.791
+        },
+        {
+          "word": "moment",
+          "start": 14.624,
+          "end": 14.944,
+          "score": 0.721
+        },
+        {
+          "word": "you",
+          "start": 14.984,
+          "end": 15.104,
+          "score": 0.726
+        },
+        {
+          "word": "woke",
+          "start": 15.144,
+          "end": 15.364,
+          "score": 0.848
+        },
+        {
+          "word": "up.",
+          "start": 15.484,
+          "end": 15.584,
+          "score": 0.984
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 16.105,
+      "end": 17.506,
+      "text": "You keep every memory.",
+      "words": [
+        {
+          "word": "You",
+          "start": 16.105,
+          "end": 16.225,
+          "score": 0.847
+        },
+        {
+          "word": "keep",
+          "start": 16.265,
+          "end": 16.525,
+          "score": 0.778
+        },
+        {
+          "word": "every",
+          "start": 16.785,
+          "end": 17.066,
+          "score": 0.616
+        },
+        {
+          "word": "memory.",
+          "start": 17.126,
+          "end": 17.506,
+          "score": 0.872
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 18.067,
+      "end": 19.388,
+      "text": "Everyone else forgets.",
+      "words": [
+        {
+          "word": "Everyone",
+          "start": 18.067,
+          "end": 18.407,
+          "score": 0.765
+        },
+        {
+          "word": "else",
+          "start": 18.487,
+          "end": 18.707,
+          "score": 0.74
+        },
+        {
+          "word": "forgets.",
+          "start": 18.927,
+          "end": 19.388,
+          "score": 0.875
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 19.968,
+      "end": 21.71,
+      "text": "But you can only do it once.",
+      "words": [
+        {
+          "word": "But",
+          "start": 19.968,
+          "end": 20.088,
+          "score": 0.832
+        },
+        {
+          "word": "you",
+          "start": 20.128,
+          "end": 20.228,
+          "score": 0.827
+        },
+        {
+          "word": "can",
+          "start": 20.248,
+          "end": 20.389,
+          "score": 0.944
+        },
+        {
+          "word": "only",
+          "start": 20.589,
+          "end": 20.849,
+          "score": 0.716
+        },
+        {
+          "word": "do",
+          "start": 20.909,
+          "end": 21.049,
+          "score": 0.766
+        },
+        {
+          "word": "it",
+          "start": 21.109,
+          "end": 21.169,
+          "score": 0.749
+        },
+        {
+          "word": "once.",
+          "start": 21.469,
+          "end": 21.71,
+          "score": 0.729
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 22.43,
+      "end": 22.65,
+      "text": "Ever.",
+      "words": [
+        {
+          "word": "Ever.",
+          "start": 22.43,
+          "end": 22.65,
+          "score": 0.865
+        }
+      ],
+      "avg_logprob": -0.057178354426606064
+    },
+    {
+      "start": 23.391,
+      "end": 24.612,
+      "text": " So, here's the question.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 23.391,
+          "end": 23.611,
+          "score": 0.961
+        },
+        {
+          "word": "here's",
+          "start": 23.831,
+          "end": 24.051,
+          "score": 0.724
+        },
+        {
+          "word": "the",
+          "start": 24.071,
+          "end": 24.152,
+          "score": 0.856
+        },
+        {
+          "word": "question.",
+          "start": 24.172,
+          "end": 24.612,
+          "score": 0.709
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 25.112,
+      "end": 26.193,
+      "text": "What would you use it on?",
+      "words": [
+        {
+          "word": "What",
+          "start": 25.112,
+          "end": 25.232,
+          "score": 0.751
+        },
+        {
+          "word": "would",
+          "start": 25.272,
+          "end": 25.412,
+          "score": 0.894
+        },
+        {
+          "word": "you",
+          "start": 25.432,
+          "end": 25.552,
+          "score": 0.676
+        },
+        {
+          "word": "use",
+          "start": 25.692,
+          "end": 25.852,
+          "score": 0.684
+        },
+        {
+          "word": "it",
+          "start": 25.892,
+          "end": 25.953,
+          "score": 0.75
+        },
+        {
+          "word": "on?",
+          "start": 26.073,
+          "end": 26.193,
+          "score": 0.757
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 26.753,
+      "end": 28.494,
+      "text": "And would you even use it at all?",
+      "words": [
+        {
+          "word": "And",
+          "start": 26.753,
+          "end": 26.913,
+          "score": 0.661
+        },
+        {
+          "word": "would",
+          "start": 27.233,
+          "end": 27.393,
+          "score": 0.798
+        },
+        {
+          "word": "you",
+          "start": 27.413,
+          "end": 27.533,
+          "score": 0.703
+        },
+        {
+          "word": "even",
+          "start": 27.593,
+          "end": 27.774,
+          "score": 0.835
+        },
+        {
+          "word": "use",
+          "start": 27.894,
+          "end": 28.034,
+          "score": 0.678
+        },
+        {
+          "word": "it",
+          "start": 28.074,
+          "end": 28.134,
+          "score": 0.747
+        },
+        {
+          "word": "at",
+          "start": 28.174,
+          "end": 28.234,
+          "score": 0.748
+        },
+        {
+          "word": "all?",
+          "start": 28.334,
+          "end": 28.494,
+          "score": 0.83
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 29.054,
+      "end": 29.675,
+      "text": "Let's find out.",
+      "words": [
+        {
+          "word": "Let's",
+          "start": 29.054,
+          "end": 29.234,
+          "score": 0.897
+        },
+        {
+          "word": "find",
+          "start": 29.274,
+          "end": 29.475,
+          "score": 0.708
+        },
+        {
+          "word": "out.",
+          "start": 29.555,
+          "end": 29.675,
+          "score": 0.886
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 30.335,
+      "end": 31.436,
+      "text": "First, the rules.",
+      "words": [
+        {
+          "word": "First,",
+          "start": 30.335,
+          "end": 30.635,
+          "score": 0.836
+        },
+        {
+          "word": "the",
+          "start": 30.935,
+          "end": 31.035,
+          "score": 0.827
+        },
+        {
+          "word": "rules.",
+          "start": 31.075,
+          "end": 31.436,
+          "score": 0.752
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 31.996,
+      "end": 35.418,
+      "text": "The rewind only goes back to the start of the same day.",
+      "words": [
+        {
+          "word": "The",
+          "start": 31.996,
+          "end": 32.096,
+          "score": 0.997
+        },
+        {
+          "word": "rewind",
+          "start": 32.156,
+          "end": 32.656,
+          "score": 0.833
+        },
+        {
+          "word": "only",
+          "start": 32.856,
+          "end": 33.077,
+          "score": 0.865
+        },
+        {
+          "word": "goes",
+          "start": 33.137,
+          "end": 33.337,
+          "score": 0.67
+        },
+        {
+          "word": "back",
+          "start": 33.417,
+          "end": 33.637,
+          "score": 0.844
+        },
+        {
+          "word": "to",
+          "start": 33.677,
+          "end": 33.777,
+          "score": 0.99
+        },
+        {
+          "word": "the",
+          "start": 33.817,
+          "end": 33.917,
+          "score": 0.831
+        },
+        {
+          "word": "start",
+          "start": 33.997,
+          "end": 34.337,
+          "score": 0.83
+        },
+        {
+          "word": "of",
+          "start": 34.397,
+          "end": 34.477,
+          "score": 0.721
+        },
+        {
+          "word": "the",
+          "start": 34.517,
+          "end": 34.617,
+          "score": 0.993
+        },
+        {
+          "word": "same",
+          "start": 34.738,
+          "end": 35.078,
+          "score": 0.84
+        },
+        {
+          "word": "day.",
+          "start": 35.138,
+          "end": 35.418,
+          "score": 0.75
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 35.838,
+      "end": 37.439,
+      "text": "You can't jump back years.",
+      "words": [
+        {
+          "word": "You",
+          "start": 35.838,
+          "end": 35.978,
+          "score": 0.608
+        },
+        {
+          "word": "can't",
+          "start": 36.058,
+          "end": 36.358,
+          "score": 0.709
+        },
+        {
+          "word": "jump",
+          "start": 36.418,
+          "end": 36.659,
+          "score": 0.692
+        },
+        {
+          "word": "back",
+          "start": 36.719,
+          "end": 36.919,
+          "score": 0.886
+        },
+        {
+          "word": "years.",
+          "start": 37.019,
+          "end": 37.439,
+          "score": 0.759
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 37.759,
+      "end": 39.36,
+      "text": "You can't fix your whole life.",
+      "words": [
+        {
+          "word": "You",
+          "start": 37.759,
+          "end": 37.859,
+          "score": 0.834
+        },
+        {
+          "word": "can't",
+          "start": 37.899,
+          "end": 38.139,
+          "score": 0.703
+        },
+        {
+          "word": "fix",
+          "start": 38.26,
+          "end": 38.52,
+          "score": 0.824
+        },
+        {
+          "word": "your",
+          "start": 38.54,
+          "end": 38.7,
+          "score": 0.89
+        },
+        {
+          "word": "whole",
+          "start": 38.78,
+          "end": 39.0,
+          "score": 0.63
+        },
+        {
+          "word": "life.",
+          "start": 39.08,
+          "end": 39.36,
+          "score": 0.834
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 39.88,
+      "end": 42.722,
+      "text": "You get one do-over of one single day.",
+      "words": [
+        {
+          "word": "You",
+          "start": 39.88,
+          "end": 40.0,
+          "score": 0.889
+        },
+        {
+          "word": "get",
+          "start": 40.041,
+          "end": 40.181,
+          "score": 0.94
+        },
+        {
+          "word": "one",
+          "start": 40.481,
+          "end": 40.601,
+          "score": 0.822
+        },
+        {
+          "word": "do-over",
+          "start": 40.661,
+          "end": 41.201,
+          "score": 0.788
+        },
+        {
+          "word": "of",
+          "start": 41.341,
+          "end": 41.421,
+          "score": 0.83
+        },
+        {
+          "word": "one",
+          "start": 41.701,
+          "end": 41.862,
+          "score": 0.53
+        },
+        {
+          "word": "single",
+          "start": 42.022,
+          "end": 42.382,
+          "score": 0.806
+        },
+        {
+          "word": "day.",
+          "start": 42.442,
+          "end": 42.722,
+          "score": 0.698
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 43.042,
+      "end": 45.564,
+      "text": "And then, the button goes dark forever.",
+      "words": [
+        {
+          "word": "And",
+          "start": 43.042,
+          "end": 43.142,
+          "score": 0.668
+        },
+        {
+          "word": "then,",
+          "start": 43.202,
+          "end": 43.442,
+          "score": 0.86
+        },
+        {
+          "word": "the",
+          "start": 43.763,
+          "end": 43.883,
+          "score": 0.72
+        },
+        {
+          "word": "button",
+          "start": 43.943,
+          "end": 44.223,
+          "score": 0.817
+        },
+        {
+          "word": "goes",
+          "start": 44.263,
+          "end": 44.503,
+          "score": 0.745
+        },
+        {
+          "word": "dark",
+          "start": 44.563,
+          "end": 44.863,
+          "score": 0.848
+        },
+        {
+          "word": "forever.",
+          "start": 45.123,
+          "end": 45.564,
+          "score": 0.748
+        }
+      ],
+      "avg_logprob": -0.05748477452490703
+    },
+    {
+      "start": 46.344,
+      "end": 48.365,
+      "text": " So, let's start with the obvious move.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 46.344,
+          "end": 46.564,
+          "score": 0.861
+        },
+        {
+          "word": "let's",
+          "start": 46.804,
+          "end": 47.004,
+          "score": 0.875
+        },
+        {
+          "word": "start",
+          "start": 47.044,
+          "end": 47.285,
+          "score": 0.862
+        },
+        {
+          "word": "with",
+          "start": 47.325,
+          "end": 47.445,
+          "score": 0.883
+        },
+        {
+          "word": "the",
+          "start": 47.465,
+          "end": 47.565,
+          "score": 0.825
+        },
+        {
+          "word": "obvious",
+          "start": 47.685,
+          "end": 48.045,
+          "score": 0.845
+        },
+        {
+          "word": "move.",
+          "start": 48.105,
+          "end": 48.365,
+          "score": 0.942
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 49.066,
+      "end": 49.366,
+      "text": "Money.",
+      "words": [
+        {
+          "word": "Money.",
+          "start": 49.066,
+          "end": 49.366,
+          "score": 0.862
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 49.966,
+      "end": 51.447,
+      "text": "Imagine it's a lottery night.",
+      "words": [
+        {
+          "word": "Imagine",
+          "start": 49.966,
+          "end": 50.406,
+          "score": 0.813
+        },
+        {
+          "word": "it's",
+          "start": 50.506,
+          "end": 50.647,
+          "score": 0.681
+        },
+        {
+          "word": "a",
+          "start": 50.687,
+          "end": 50.707,
+          "score": 0.999
+        },
+        {
+          "word": "lottery",
+          "start": 50.807,
+          "end": 51.167,
+          "score": 0.919
+        },
+        {
+          "word": "night.",
+          "start": 51.207,
+          "end": 51.447,
+          "score": 0.883
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 51.907,
+      "end": 56.61,
+      "text": "You watch the numbers being drawn on TV and you write every single one of them down.",
+      "words": [
+        {
+          "word": "You",
+          "start": 51.907,
+          "end": 52.047,
+          "score": 0.777
+        },
+        {
+          "word": "watch",
+          "start": 52.087,
+          "end": 52.347,
+          "score": 0.78
+        },
+        {
+          "word": "the",
+          "start": 52.388,
+          "end": 52.468,
+          "score": 0.893
+        },
+        {
+          "word": "numbers",
+          "start": 52.528,
+          "end": 52.848,
+          "score": 0.889
+        },
+        {
+          "word": "being",
+          "start": 52.908,
+          "end": 53.128,
+          "score": 0.809
+        },
+        {
+          "word": "drawn",
+          "start": 53.168,
+          "end": 53.468,
+          "score": 0.856
+        },
+        {
+          "word": "on",
+          "start": 53.528,
+          "end": 53.608,
+          "score": 0.859
+        },
+        {
+          "word": "TV",
+          "start": 53.668,
+          "end": 54.149,
+          "score": 0.871
+        },
+        {
+          "word": "and",
+          "start": 54.389,
+          "end": 54.469,
+          "score": 0.862
+        },
+        {
+          "word": "you",
+          "start": 54.509,
+          "end": 54.629,
+          "score": 0.917
+        },
+        {
+          "word": "write",
+          "start": 54.669,
+          "end": 54.869,
+          "score": 0.825
+        },
+        {
+          "word": "every",
+          "start": 55.129,
+          "end": 55.409,
+          "score": 0.689
+        },
+        {
+          "word": "single",
+          "start": 55.489,
+          "end": 55.809,
+          "score": 0.75
+        },
+        {
+          "word": "one",
+          "start": 55.909,
+          "end": 55.99,
+          "score": 0.885
+        },
+        {
+          "word": "of",
+          "start": 56.03,
+          "end": 56.09,
+          "score": 0.752
+        },
+        {
+          "word": "them",
+          "start": 56.13,
+          "end": 56.27,
+          "score": 0.842
+        },
+        {
+          "word": "down.",
+          "start": 56.31,
+          "end": 56.61,
+          "score": 0.825
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 57.11,
+      "end": 58.551,
+      "text": "Then, you press the button.",
+      "words": [
+        {
+          "word": "Then,",
+          "start": 57.11,
+          "end": 57.35,
+          "score": 0.846
+        },
+        {
+          "word": "you",
+          "start": 57.65,
+          "end": 57.791,
+          "score": 0.989
+        },
+        {
+          "word": "press",
+          "start": 57.851,
+          "end": 58.111,
+          "score": 0.843
+        },
+        {
+          "word": "the",
+          "start": 58.151,
+          "end": 58.231,
+          "score": 0.869
+        },
+        {
+          "word": "button.",
+          "start": 58.271,
+          "end": 58.551,
+          "score": 0.846
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 59.071,
+      "end": 59.852,
+      "text": "It's morning again.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 59.071,
+          "end": 59.191,
+          "score": 0.765
+        },
+        {
+          "word": "morning",
+          "start": 59.251,
+          "end": 59.552,
+          "score": 0.704
+        },
+        {
+          "word": "again.",
+          "start": 59.592,
+          "end": 59.852,
+          "score": 0.864
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 60.312,
+      "end": 64.895,
+      "text": "You walk into a shop, buy one ticket and pick those exact numbers.",
+      "words": [
+        {
+          "word": "You",
+          "start": 60.312,
+          "end": 60.452,
+          "score": 0.795
+        },
+        {
+          "word": "walk",
+          "start": 60.512,
+          "end": 60.712,
+          "score": 0.903
+        },
+        {
+          "word": "into",
+          "start": 60.752,
+          "end": 60.952,
+          "score": 0.81
+        },
+        {
+          "word": "a",
+          "start": 60.992,
+          "end": 61.032,
+          "score": 0.499
+        },
+        {
+          "word": "shop,",
+          "start": 61.092,
+          "end": 61.373,
+          "score": 0.927
+        },
+        {
+          "word": "buy",
+          "start": 61.733,
+          "end": 61.933,
+          "score": 0.743
+        },
+        {
+          "word": "one",
+          "start": 62.093,
+          "end": 62.213,
+          "score": 0.743
+        },
+        {
+          "word": "ticket",
+          "start": 62.273,
+          "end": 62.613,
+          "score": 0.886
+        },
+        {
+          "word": "and",
+          "start": 62.873,
+          "end": 62.973,
+          "score": 0.778
+        },
+        {
+          "word": "pick",
+          "start": 63.054,
+          "end": 63.294,
+          "score": 0.81
+        },
+        {
+          "word": "those",
+          "start": 63.434,
+          "end": 63.754,
+          "score": 0.717
+        },
+        {
+          "word": "exact",
+          "start": 63.914,
+          "end": 64.414,
+          "score": 0.858
+        },
+        {
+          "word": "numbers.",
+          "start": 64.494,
+          "end": 64.895,
+          "score": 0.844
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 65.435,
+      "end": 69.877,
+      "text": "The odds of winning the biggest jackpot are around 1 in 300 million.",
+      "words": [
+        {
+          "word": "The",
+          "start": 65.435,
+          "end": 65.515,
+          "score": 0.895
+        },
+        {
+          "word": "odds",
+          "start": 65.595,
+          "end": 65.775,
+          "score": 0.678
+        },
+        {
+          "word": "of",
+          "start": 65.815,
+          "end": 65.875,
+          "score": 0.866
+        },
+        {
+          "word": "winning",
+          "start": 65.915,
+          "end": 66.175,
+          "score": 0.87
+        },
+        {
+          "word": "the",
+          "start": 66.215,
+          "end": 66.315,
+          "score": 0.718
+        },
+        {
+          "word": "biggest",
+          "start": 66.415,
+          "end": 66.736,
+          "score": 0.805
+        },
+        {
+          "word": "jackpot",
+          "start": 66.796,
+          "end": 67.296,
+          "score": 0.911
+        },
+        {
+          "word": "are",
+          "start": 67.416,
+          "end": 67.536,
+          "score": 0.768
+        },
+        {
+          "word": "around",
+          "start": 67.596,
+          "end": 67.916,
+          "score": 0.78
+        },
+        {
+          "word": "1",
+          "start": 68.196,
+          "end": 68.337,
+          "score": 0.214
+        },
+        {
+          "word": "in",
+          "start": 68.497,
+          "end": 68.957,
+          "score": 0.761
+        },
+        {
+          "word": "300",
+          "start": 69.077,
+          "end": 69.357,
+          "score": 0.767
+        },
+        {
+          "word": "million.",
+          "start": 69.457,
+          "end": 69.877,
+          "score": 0.864
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 70.278,
+      "end": 72.479,
+      "text": "But for you, they're 1 in 1.",
+      "words": [
+        {
+          "word": "But",
+          "start": 70.278,
+          "end": 70.398,
+          "score": 0.839
+        },
+        {
+          "word": "for",
+          "start": 70.458,
+          "end": 70.558,
+          "score": 0.974
+        },
+        {
+          "word": "you,",
+          "start": 70.618,
+          "end": 70.838,
+          "score": 0.9
+        },
+        {
+          "word": "they're",
+          "start": 71.258,
+          "end": 71.498,
+          "score": 0.778
+        },
+        {
+          "word": "1",
+          "start": 71.678,
+          "end": 71.818,
+          "score": 0.179
+        },
+        {
+          "word": "in",
+          "start": 71.979,
+          "end": 72.059,
+          "score": 0.808
+        },
+        {
+          "word": "1.",
+          "start": 72.359,
+          "end": 72.479,
+          "score": 0.6
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 72.999,
+      "end": 73.98,
+      "text": "It sounds perfect.",
+      "words": [
+        {
+          "word": "It",
+          "start": 72.999,
+          "end": 73.079,
+          "score": 0.813
+        },
+        {
+          "word": "sounds",
+          "start": 73.119,
+          "end": 73.399,
+          "score": 0.753
+        },
+        {
+          "word": "perfect.",
+          "start": 73.519,
+          "end": 73.98,
+          "score": 0.889
+        }
+      ],
+      "avg_logprob": -0.07067376763579693
+    },
+    {
+      "start": 74.56,
+      "end": 76.341,
+      "text": " But think about what you just did.",
+      "words": [
+        {
+          "word": "But",
+          "start": 74.56,
+          "end": 74.7,
+          "score": 0.939
+        },
+        {
+          "word": "think",
+          "start": 75.0,
+          "end": 75.221,
+          "score": 0.763
+        },
+        {
+          "word": "about",
+          "start": 75.261,
+          "end": 75.461,
+          "score": 0.873
+        },
+        {
+          "word": "what",
+          "start": 75.501,
+          "end": 75.621,
+          "score": 0.762
+        },
+        {
+          "word": "you",
+          "start": 75.661,
+          "end": 75.781,
+          "score": 0.918
+        },
+        {
+          "word": "just",
+          "start": 75.801,
+          "end": 76.001,
+          "score": 0.721
+        },
+        {
+          "word": "did.",
+          "start": 76.061,
+          "end": 76.341,
+          "score": 0.769
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 76.842,
+      "end": 80.405,
+      "text": "You used your only rewind ever on money.",
+      "words": [
+        {
+          "word": "You",
+          "start": 76.842,
+          "end": 77.042,
+          "score": 0.796
+        },
+        {
+          "word": "used",
+          "start": 77.202,
+          "end": 77.382,
+          "score": 0.837
+        },
+        {
+          "word": "your",
+          "start": 77.422,
+          "end": 77.602,
+          "score": 0.808
+        },
+        {
+          "word": "only",
+          "start": 77.823,
+          "end": 78.103,
+          "score": 0.755
+        },
+        {
+          "word": "rewind",
+          "start": 78.183,
+          "end": 78.723,
+          "score": 0.85
+        },
+        {
+          "word": "ever",
+          "start": 79.084,
+          "end": 79.324,
+          "score": 0.65
+        },
+        {
+          "word": "on",
+          "start": 79.804,
+          "end": 79.904,
+          "score": 0.77
+        },
+        {
+          "word": "money.",
+          "start": 80.104,
+          "end": 80.405,
+          "score": 0.7
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 80.885,
+      "end": 84.268,
+      "text": "And in some places, big lottery winners have to go public.",
+      "words": [
+        {
+          "word": "And",
+          "start": 80.885,
+          "end": 80.985,
+          "score": 0.946
+        },
+        {
+          "word": "in",
+          "start": 81.025,
+          "end": 81.085,
+          "score": 0.752
+        },
+        {
+          "word": "some",
+          "start": 81.165,
+          "end": 81.345,
+          "score": 0.78
+        },
+        {
+          "word": "places,",
+          "start": 81.385,
+          "end": 81.866,
+          "score": 0.723
+        },
+        {
+          "word": "big",
+          "start": 82.146,
+          "end": 82.346,
+          "score": 0.984
+        },
+        {
+          "word": "lottery",
+          "start": 82.406,
+          "end": 82.746,
+          "score": 0.891
+        },
+        {
+          "word": "winners",
+          "start": 82.786,
+          "end": 83.127,
+          "score": 0.873
+        },
+        {
+          "word": "have",
+          "start": 83.247,
+          "end": 83.447,
+          "score": 0.992
+        },
+        {
+          "word": "to",
+          "start": 83.487,
+          "end": 83.547,
+          "score": 0.989
+        },
+        {
+          "word": "go",
+          "start": 83.587,
+          "end": 83.727,
+          "score": 0.858
+        },
+        {
+          "word": "public.",
+          "start": 83.827,
+          "end": 84.268,
+          "score": 0.912
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 84.808,
+      "end": 86.81,
+      "text": "Suddenly, everyone knows your name.",
+      "words": [
+        {
+          "word": "Suddenly,",
+          "start": 84.808,
+          "end": 85.268,
+          "score": 0.9
+        },
+        {
+          "word": "everyone",
+          "start": 85.609,
+          "end": 86.049,
+          "score": 0.838
+        },
+        {
+          "word": "knows",
+          "start": 86.089,
+          "end": 86.309,
+          "score": 0.713
+        },
+        {
+          "word": "your",
+          "start": 86.349,
+          "end": 86.489,
+          "score": 0.916
+        },
+        {
+          "word": "name.",
+          "start": 86.529,
+          "end": 86.81,
+          "score": 0.75
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 87.29,
+      "end": 88.231,
+      "text": "Old friends call.",
+      "words": [
+        {
+          "word": "Old",
+          "start": 87.29,
+          "end": 87.43,
+          "score": 0.885
+        },
+        {
+          "word": "friends",
+          "start": 87.53,
+          "end": 87.85,
+          "score": 0.74
+        },
+        {
+          "word": "call.",
+          "start": 87.91,
+          "end": 88.231,
+          "score": 0.912
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 88.531,
+      "end": 89.752,
+      "text": "Strangers ask for help.",
+      "words": [
+        {
+          "word": "Strangers",
+          "start": 88.531,
+          "end": 89.051,
+          "score": 0.72
+        },
+        {
+          "word": "ask",
+          "start": 89.131,
+          "end": 89.311,
+          "score": 0.817
+        },
+        {
+          "word": "for",
+          "start": 89.331,
+          "end": 89.452,
+          "score": 0.786
+        },
+        {
+          "word": "help.",
+          "start": 89.492,
+          "end": 89.752,
+          "score": 0.864
+        }
+      ],
+      "avg_logprob": -0.07330271419213742
+    },
+    {
+      "start": 90.172,
+      "end": 93.853,
+      "text": " Your quiet life is over, and the button is dark.",
+      "words": [
+        {
+          "word": "Your",
+          "start": 90.172,
+          "end": 90.312,
+          "score": 0.931
+        },
+        {
+          "word": "quiet",
+          "start": 90.412,
+          "end": 90.772,
+          "score": 0.749
+        },
+        {
+          "word": "life",
+          "start": 90.812,
+          "end": 91.072,
+          "score": 0.887
+        },
+        {
+          "word": "is",
+          "start": 91.372,
+          "end": 91.452,
+          "score": 0.668
+        },
+        {
+          "word": "over,",
+          "start": 91.713,
+          "end": 91.973,
+          "score": 0.765
+        },
+        {
+          "word": "and",
+          "start": 92.473,
+          "end": 92.573,
+          "score": 0.835
+        },
+        {
+          "word": "the",
+          "start": 92.613,
+          "end": 92.693,
+          "score": 0.835
+        },
+        {
+          "word": "button",
+          "start": 92.733,
+          "end": 93.073,
+          "score": 0.819
+        },
+        {
+          "word": "is",
+          "start": 93.313,
+          "end": 93.413,
+          "score": 0.668
+        },
+        {
+          "word": "dark.",
+          "start": 93.493,
+          "end": 93.853,
+          "score": 0.82
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 94.353,
+      "end": 97.634,
+      "text": "If something terrible happens next year, you can't undo it.",
+      "words": [
+        {
+          "word": "If",
+          "start": 94.353,
+          "end": 94.413,
+          "score": 0.971
+        },
+        {
+          "word": "something",
+          "start": 94.473,
+          "end": 94.773,
+          "score": 0.867
+        },
+        {
+          "word": "terrible",
+          "start": 94.853,
+          "end": 95.314,
+          "score": 0.849
+        },
+        {
+          "word": "happens",
+          "start": 95.354,
+          "end": 95.714,
+          "score": 0.857
+        },
+        {
+          "word": "next",
+          "start": 95.774,
+          "end": 95.974,
+          "score": 0.815
+        },
+        {
+          "word": "year,",
+          "start": 96.014,
+          "end": 96.254,
+          "score": 0.674
+        },
+        {
+          "word": "you",
+          "start": 96.574,
+          "end": 96.714,
+          "score": 0.833
+        },
+        {
+          "word": "can't",
+          "start": 96.774,
+          "end": 97.094,
+          "score": 0.729
+        },
+        {
+          "word": "undo",
+          "start": 97.194,
+          "end": 97.494,
+          "score": 0.876
+        },
+        {
+          "word": "it.",
+          "start": 97.554,
+          "end": 97.634,
+          "score": 0.835
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 98.315,
+      "end": 100.475,
+      "text": "So maybe you don't spend it on money.",
+      "words": [
+        {
+          "word": "So",
+          "start": 98.315,
+          "end": 98.555,
+          "score": 0.901
+        },
+        {
+          "word": "maybe",
+          "start": 98.875,
+          "end": 99.135,
+          "score": 0.836
+        },
+        {
+          "word": "you",
+          "start": 99.175,
+          "end": 99.315,
+          "score": 0.879
+        },
+        {
+          "word": "don't",
+          "start": 99.395,
+          "end": 99.635,
+          "score": 0.739
+        },
+        {
+          "word": "spend",
+          "start": 99.695,
+          "end": 99.935,
+          "score": 0.911
+        },
+        {
+          "word": "it",
+          "start": 99.975,
+          "end": 100.035,
+          "score": 0.75
+        },
+        {
+          "word": "on",
+          "start": 100.115,
+          "end": 100.175,
+          "score": 0.998
+        },
+        {
+          "word": "money.",
+          "start": 100.235,
+          "end": 100.475,
+          "score": 0.783
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 101.015,
+      "end": 102.796,
+      "text": "Maybe you save it for an emergency.",
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 101.015,
+          "end": 101.315,
+          "score": 0.881
+        },
+        {
+          "word": "you",
+          "start": 101.376,
+          "end": 101.516,
+          "score": 0.947
+        },
+        {
+          "word": "save",
+          "start": 101.576,
+          "end": 101.796,
+          "score": 0.821
+        },
+        {
+          "word": "it",
+          "start": 101.816,
+          "end": 101.876,
+          "score": 0.745
+        },
+        {
+          "word": "for",
+          "start": 101.916,
+          "end": 102.056,
+          "score": 0.861
+        },
+        {
+          "word": "an",
+          "start": 102.096,
+          "end": 102.136,
+          "score": 0.999
+        },
+        {
+          "word": "emergency.",
+          "start": 102.196,
+          "end": 102.796,
+          "score": 0.844
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 103.296,
+      "end": 104.036,
+      "text": "A car crash.",
+      "words": [
+        {
+          "word": "A",
+          "start": 103.296,
+          "end": 103.336,
+          "score": 0.609
+        },
+        {
+          "word": "car",
+          "start": 103.396,
+          "end": 103.616,
+          "score": 0.835
+        },
+        {
+          "word": "crash.",
+          "start": 103.676,
+          "end": 104.036,
+          "score": 0.892
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 104.376,
+      "end": 104.877,
+      "text": "A fall.",
+      "words": [
+        {
+          "word": "A",
+          "start": 104.376,
+          "end": 104.416,
+          "score": 0.999
+        },
+        {
+          "word": "fall.",
+          "start": 104.516,
+          "end": 104.877,
+          "score": 0.912
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 105.297,
+      "end": 106.537,
+      "text": "A terrible phone call.",
+      "words": [
+        {
+          "word": "A",
+          "start": 105.297,
+          "end": 105.337,
+          "score": 0.981
+        },
+        {
+          "word": "terrible",
+          "start": 105.437,
+          "end": 105.897,
+          "score": 0.844
+        },
+        {
+          "word": "phone",
+          "start": 105.957,
+          "end": 106.217,
+          "score": 0.727
+        },
+        {
+          "word": "call.",
+          "start": 106.257,
+          "end": 106.537,
+          "score": 0.938
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 106.937,
+      "end": 108.918,
+      "text": "The day someone you love gets hurt.",
+      "words": [
+        {
+          "word": "The",
+          "start": 106.937,
+          "end": 107.037,
+          "score": 0.94
+        },
+        {
+          "word": "day",
+          "start": 107.097,
+          "end": 107.317,
+          "score": 0.713
+        },
+        {
+          "word": "someone",
+          "start": 107.437,
+          "end": 107.737,
+          "score": 0.913
+        },
+        {
+          "word": "you",
+          "start": 107.757,
+          "end": 107.918,
+          "score": 0.743
+        },
+        {
+          "word": "love",
+          "start": 107.978,
+          "end": 108.258,
+          "score": 0.813
+        },
+        {
+          "word": "gets",
+          "start": 108.338,
+          "end": 108.558,
+          "score": 0.759
+        },
+        {
+          "word": "hurt.",
+          "start": 108.618,
+          "end": 108.918,
+          "score": 0.85
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 109.438,
+      "end": 112.299,
+      "text": "That's the kind of day you would give anything to take back.",
+      "words": [
+        {
+          "word": "That's",
+          "start": 109.438,
+          "end": 109.698,
+          "score": 0.779
+        },
+        {
+          "word": "the",
+          "start": 109.738,
+          "end": 109.818,
+          "score": 1.0
+        },
+        {
+          "word": "kind",
+          "start": 109.858,
+          "end": 110.078,
+          "score": 0.673
+        },
+        {
+          "word": "of",
+          "start": 110.118,
+          "end": 110.178,
+          "score": 0.75
+        },
+        {
+          "word": "day",
+          "start": 110.218,
+          "end": 110.398,
+          "score": 0.976
+        },
+        {
+          "word": "you",
+          "start": 110.458,
+          "end": 110.558,
+          "score": 0.707
+        },
+        {
+          "word": "would",
+          "start": 110.598,
+          "end": 110.738,
+          "score": 0.894
+        },
+        {
+          "word": "give",
+          "start": 110.758,
+          "end": 110.918,
+          "score": 0.814
+        },
+        {
+          "word": "anything",
+          "start": 111.199,
+          "end": 111.579,
+          "score": 0.875
+        },
+        {
+          "word": "to",
+          "start": 111.639,
+          "end": 111.719,
+          "score": 0.827
+        },
+        {
+          "word": "take",
+          "start": 111.779,
+          "end": 111.959,
+          "score": 0.787
+        },
+        {
+          "word": "back.",
+          "start": 112.019,
+          "end": 112.299,
+          "score": 0.951
+        }
+      ],
+      "avg_logprob": -0.04245885098591829
+    },
+    {
+      "start": 112.899,
+      "end": 114.38,
+      "text": " So you decide to wait.",
+      "words": [
+        {
+          "word": "So",
+          "start": 112.899,
+          "end": 113.119,
+          "score": 0.902
+        },
+        {
+          "word": "you",
+          "start": 113.4,
+          "end": 113.54,
+          "score": 0.75
+        },
+        {
+          "word": "decide",
+          "start": 113.58,
+          "end": 113.94,
+          "score": 0.921
+        },
+        {
+          "word": "to",
+          "start": 113.98,
+          "end": 114.06,
+          "score": 0.998
+        },
+        {
+          "word": "wait.",
+          "start": 114.12,
+          "end": 114.38,
+          "score": 0.913
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 114.981,
+      "end": 117.803,
+      "text": "And this is where the rewind starts to change you.",
+      "words": [
+        {
+          "word": "And",
+          "start": 114.981,
+          "end": 115.061,
+          "score": 0.834
+        },
+        {
+          "word": "this",
+          "start": 115.161,
+          "end": 115.481,
+          "score": 0.742
+        },
+        {
+          "word": "is",
+          "start": 115.661,
+          "end": 115.741,
+          "score": 0.501
+        },
+        {
+          "word": "where",
+          "start": 115.781,
+          "end": 115.942,
+          "score": 0.849
+        },
+        {
+          "word": "the",
+          "start": 115.982,
+          "end": 116.062,
+          "score": 0.836
+        },
+        {
+          "word": "rewind",
+          "start": 116.122,
+          "end": 116.602,
+          "score": 0.855
+        },
+        {
+          "word": "starts",
+          "start": 116.682,
+          "end": 117.002,
+          "score": 0.848
+        },
+        {
+          "word": "to",
+          "start": 117.063,
+          "end": 117.163,
+          "score": 0.988
+        },
+        {
+          "word": "change",
+          "start": 117.243,
+          "end": 117.603,
+          "score": 0.835
+        },
+        {
+          "word": "you.",
+          "start": 117.643,
+          "end": 117.803,
+          "score": 0.876
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 118.384,
+      "end": 120.505,
+      "text": "Every bad day you look at the button.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 118.384,
+          "end": 118.644,
+          "score": 0.736
+        },
+        {
+          "word": "bad",
+          "start": 118.724,
+          "end": 119.004,
+          "score": 0.804
+        },
+        {
+          "word": "day",
+          "start": 119.084,
+          "end": 119.384,
+          "score": 0.757
+        },
+        {
+          "word": "you",
+          "start": 119.625,
+          "end": 119.785,
+          "score": 0.867
+        },
+        {
+          "word": "look",
+          "start": 119.825,
+          "end": 119.985,
+          "score": 0.92
+        },
+        {
+          "word": "at",
+          "start": 120.005,
+          "end": 120.065,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 120.105,
+          "end": 120.185,
+          "score": 0.833
+        },
+        {
+          "word": "button.",
+          "start": 120.225,
+          "end": 120.505,
+          "score": 0.927
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 120.966,
+      "end": 122.927,
+      "text": "Did I fail that test badly enough?",
+      "words": [
+        {
+          "word": "Did",
+          "start": 120.966,
+          "end": 121.106,
+          "score": 0.667
+        },
+        {
+          "word": "I",
+          "start": 121.166,
+          "end": 121.226,
+          "score": 0.604
+        },
+        {
+          "word": "fail",
+          "start": 121.346,
+          "end": 121.626,
+          "score": 0.697
+        },
+        {
+          "word": "that",
+          "start": 121.666,
+          "end": 121.826,
+          "score": 0.797
+        },
+        {
+          "word": "test",
+          "start": 121.907,
+          "end": 122.187,
+          "score": 0.857
+        },
+        {
+          "word": "badly",
+          "start": 122.267,
+          "end": 122.627,
+          "score": 0.906
+        },
+        {
+          "word": "enough?",
+          "start": 122.667,
+          "end": 122.927,
+          "score": 0.832
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 123.428,
+      "end": 124.889,
+      "text": "Was that argument bad enough?",
+      "words": [
+        {
+          "word": "Was",
+          "start": 123.428,
+          "end": 123.548,
+          "score": 0.858
+        },
+        {
+          "word": "that",
+          "start": 123.588,
+          "end": 123.748,
+          "score": 0.835
+        },
+        {
+          "word": "argument",
+          "start": 123.948,
+          "end": 124.328,
+          "score": 0.959
+        },
+        {
+          "word": "bad",
+          "start": 124.389,
+          "end": 124.609,
+          "score": 0.779
+        },
+        {
+          "word": "enough?",
+          "start": 124.649,
+          "end": 124.889,
+          "score": 0.877
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 125.469,
+      "end": 126.31,
+      "text": "Is this the day?",
+      "words": [
+        {
+          "word": "Is",
+          "start": 125.469,
+          "end": 125.549,
+          "score": 0.714
+        },
+        {
+          "word": "this",
+          "start": 125.65,
+          "end": 125.85,
+          "score": 0.912
+        },
+        {
+          "word": "the",
+          "start": 125.93,
+          "end": 126.03,
+          "score": 0.834
+        },
+        {
+          "word": "day?",
+          "start": 126.05,
+          "end": 126.31,
+          "score": 0.722
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 126.851,
+      "end": 129.012,
+      "text": "Or should I keep waiting for something worse?",
+      "words": [
+        {
+          "word": "Or",
+          "start": 126.851,
+          "end": 126.951,
+          "score": 0.444
+        },
+        {
+          "word": "should",
+          "start": 127.151,
+          "end": 127.351,
+          "score": 0.741
+        },
+        {
+          "word": "I",
+          "start": 127.391,
+          "end": 127.431,
+          "score": 0.803
+        },
+        {
+          "word": "keep",
+          "start": 127.491,
+          "end": 127.691,
+          "score": 0.912
+        },
+        {
+          "word": "waiting",
+          "start": 127.771,
+          "end": 128.072,
+          "score": 0.946
+        },
+        {
+          "word": "for",
+          "start": 128.132,
+          "end": 128.232,
+          "score": 0.997
+        },
+        {
+          "word": "something",
+          "start": 128.272,
+          "end": 128.592,
+          "score": 0.851
+        },
+        {
+          "word": "worse?",
+          "start": 128.652,
+          "end": 129.012,
+          "score": 0.803
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 129.673,
+      "end": 130.874,
+      "text": "Gamers know this feeling.",
+      "words": [
+        {
+          "word": "Gamers",
+          "start": 129.673,
+          "end": 130.093,
+          "score": 0.801
+        },
+        {
+          "word": "know",
+          "start": 130.153,
+          "end": 130.313,
+          "score": 0.807
+        },
+        {
+          "word": "this",
+          "start": 130.333,
+          "end": 130.494,
+          "score": 0.71
+        },
+        {
+          "word": "feeling.",
+          "start": 130.534,
+          "end": 130.874,
+          "score": 0.851
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 131.294,
+      "end": 135.738,
+      "text": "You find the most powerful potion in the game and you save it for the final boss.",
+      "words": [
+        {
+          "word": "You",
+          "start": 131.294,
+          "end": 131.434,
+          "score": 0.869
+        },
+        {
+          "word": "find",
+          "start": 131.474,
+          "end": 131.735,
+          "score": 0.86
+        },
+        {
+          "word": "the",
+          "start": 131.755,
+          "end": 131.855,
+          "score": 0.831
+        },
+        {
+          "word": "most",
+          "start": 131.895,
+          "end": 132.055,
+          "score": 0.91
+        },
+        {
+          "word": "powerful",
+          "start": 132.195,
+          "end": 132.735,
+          "score": 0.888
+        },
+        {
+          "word": "potion",
+          "start": 132.795,
+          "end": 133.136,
+          "score": 0.952
+        },
+        {
+          "word": "in",
+          "start": 133.176,
+          "end": 133.236,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 133.276,
+          "end": 133.356,
+          "score": 0.833
+        },
+        {
+          "word": "game",
+          "start": 133.376,
+          "end": 133.676,
+          "score": 0.698
+        },
+        {
+          "word": "and",
+          "start": 133.876,
+          "end": 133.956,
+          "score": 0.897
+        },
+        {
+          "word": "you",
+          "start": 133.996,
+          "end": 134.137,
+          "score": 0.871
+        },
+        {
+          "word": "save",
+          "start": 134.237,
+          "end": 134.497,
+          "score": 0.828
+        },
+        {
+          "word": "it",
+          "start": 134.517,
+          "end": 134.597,
+          "score": 0.736
+        },
+        {
+          "word": "for",
+          "start": 134.637,
+          "end": 134.737,
+          "score": 1.0
+        },
+        {
+          "word": "the",
+          "start": 134.777,
+          "end": 134.857,
+          "score": 0.832
+        },
+        {
+          "word": "final",
+          "start": 134.997,
+          "end": 135.318,
+          "score": 0.885
+        },
+        {
+          "word": "boss.",
+          "start": 135.398,
+          "end": 135.738,
+          "score": 0.961
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 136.238,
+      "end": 140.342,
+      "text": "Then you reach the end and realize you never used it at all.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 136.238,
+          "end": 136.478,
+          "score": 0.772
+        },
+        {
+          "word": "you",
+          "start": 136.619,
+          "end": 136.779,
+          "score": 0.753
+        },
+        {
+          "word": "reach",
+          "start": 136.839,
+          "end": 137.059,
+          "score": 0.778
+        },
+        {
+          "word": "the",
+          "start": 137.079,
+          "end": 137.179,
+          "score": 0.731
+        },
+        {
+          "word": "end",
+          "start": 137.279,
+          "end": 137.479,
+          "score": 0.742
+        },
+        {
+          "word": "and",
+          "start": 138.08,
+          "end": 138.18,
+          "score": 0.747
+        },
+        {
+          "word": "realize",
+          "start": 138.26,
+          "end": 138.8,
+          "score": 0.82
+        },
+        {
+          "word": "you",
+          "start": 139.001,
+          "end": 139.161,
+          "score": 0.925
+        },
+        {
+          "word": "never",
+          "start": 139.281,
+          "end": 139.521,
+          "score": 0.865
+        },
+        {
+          "word": "used",
+          "start": 139.701,
+          "end": 139.881,
+          "score": 0.822
+        },
+        {
+          "word": "it",
+          "start": 139.921,
+          "end": 140.001,
+          "score": 0.663
+        },
+        {
+          "word": "at",
+          "start": 140.041,
+          "end": 140.081,
+          "score": 0.999
+        },
+        {
+          "word": "all.",
+          "start": 140.222,
+          "end": 140.342,
+          "score": 1.0
+        }
+      ],
+      "avg_logprob": -0.04102986044389136
+    },
+    {
+      "start": 140.882,
+      "end": 142.623,
+      "text": " There's real science behind this.",
+      "words": [
+        {
+          "word": "There's",
+          "start": 140.882,
+          "end": 141.122,
+          "score": 0.873
+        },
+        {
+          "word": "real",
+          "start": 141.222,
+          "end": 141.482,
+          "score": 0.77
+        },
+        {
+          "word": "science",
+          "start": 141.602,
+          "end": 141.982,
+          "score": 0.844
+        },
+        {
+          "word": "behind",
+          "start": 142.042,
+          "end": 142.342,
+          "score": 0.918
+        },
+        {
+          "word": "this.",
+          "start": 142.403,
+          "end": 142.623,
+          "score": 0.858
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 143.143,
+      "end": 149.945,
+      "text": "In the 1990s, two psychologists, Thomas Gilovich and Victoria Medvek, studied what people regret most.",
+      "words": [
+        {
+          "word": "In",
+          "start": 143.143,
+          "end": 143.203,
+          "score": 0.752
+        },
+        {
+          "word": "the",
+          "start": 143.223,
+          "end": 143.303,
+          "score": 0.834
+        },
+        {
+          "word": "1990s,",
+          "start": 143.403,
+          "end": 144.243,
+          "score": 0.607
+        },
+        {
+          "word": "two",
+          "start": 144.483,
+          "end": 144.663,
+          "score": 0.943
+        },
+        {
+          "word": "psychologists,",
+          "start": 144.723,
+          "end": 145.523,
+          "score": 0.817
+        },
+        {
+          "word": "Thomas",
+          "start": 145.784,
+          "end": 146.104,
+          "score": 0.808
+        },
+        {
+          "word": "Gilovich",
+          "start": 146.144,
+          "end": 146.644,
+          "score": 0.802
+        },
+        {
+          "word": "and",
+          "start": 146.744,
+          "end": 146.844,
+          "score": 0.685
+        },
+        {
+          "word": "Victoria",
+          "start": 146.884,
+          "end": 147.404,
+          "score": 0.842
+        },
+        {
+          "word": "Medvek,",
+          "start": 147.444,
+          "end": 147.904,
+          "score": 0.933
+        },
+        {
+          "word": "studied",
+          "start": 148.124,
+          "end": 148.484,
+          "score": 0.84
+        },
+        {
+          "word": "what",
+          "start": 148.524,
+          "end": 148.684,
+          "score": 0.508
+        },
+        {
+          "word": "people",
+          "start": 148.765,
+          "end": 149.065,
+          "score": 0.752
+        },
+        {
+          "word": "regret",
+          "start": 149.145,
+          "end": 149.505,
+          "score": 0.738
+        },
+        {
+          "word": "most.",
+          "start": 149.605,
+          "end": 149.945,
+          "score": 0.862
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 150.425,
+      "end": 153.166,
+      "text": "In the short term, people regret the things they did.",
+      "words": [
+        {
+          "word": "In",
+          "start": 150.425,
+          "end": 150.485,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 150.505,
+          "end": 150.585,
+          "score": 0.832
+        },
+        {
+          "word": "short",
+          "start": 150.645,
+          "end": 150.885,
+          "score": 0.869
+        },
+        {
+          "word": "term,",
+          "start": 150.925,
+          "end": 151.245,
+          "score": 0.885
+        },
+        {
+          "word": "people",
+          "start": 151.465,
+          "end": 151.765,
+          "score": 0.786
+        },
+        {
+          "word": "regret",
+          "start": 151.825,
+          "end": 152.166,
+          "score": 0.666
+        },
+        {
+          "word": "the",
+          "start": 152.226,
+          "end": 152.306,
+          "score": 0.856
+        },
+        {
+          "word": "things",
+          "start": 152.366,
+          "end": 152.606,
+          "score": 0.787
+        },
+        {
+          "word": "they",
+          "start": 152.666,
+          "end": 152.826,
+          "score": 0.865
+        },
+        {
+          "word": "did.",
+          "start": 152.886,
+          "end": 153.166,
+          "score": 0.838
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 153.606,
+      "end": 158.788,
+      "text": "But looking back over a whole lifetime, people regret the things they didn't do much more.",
+      "words": [
+        {
+          "word": "But",
+          "start": 153.606,
+          "end": 153.706,
+          "score": 0.838
+        },
+        {
+          "word": "looking",
+          "start": 153.766,
+          "end": 154.046,
+          "score": 0.836
+        },
+        {
+          "word": "back",
+          "start": 154.106,
+          "end": 154.306,
+          "score": 0.921
+        },
+        {
+          "word": "over",
+          "start": 154.426,
+          "end": 154.626,
+          "score": 0.83
+        },
+        {
+          "word": "a",
+          "start": 154.686,
+          "end": 154.726,
+          "score": 0.5
+        },
+        {
+          "word": "whole",
+          "start": 154.866,
+          "end": 155.107,
+          "score": 0.724
+        },
+        {
+          "word": "lifetime,",
+          "start": 155.207,
+          "end": 155.807,
+          "score": 0.88
+        },
+        {
+          "word": "people",
+          "start": 156.107,
+          "end": 156.387,
+          "score": 0.818
+        },
+        {
+          "word": "regret",
+          "start": 156.467,
+          "end": 156.767,
+          "score": 0.706
+        },
+        {
+          "word": "the",
+          "start": 156.807,
+          "end": 156.907,
+          "score": 0.668
+        },
+        {
+          "word": "things",
+          "start": 156.947,
+          "end": 157.187,
+          "score": 0.672
+        },
+        {
+          "word": "they",
+          "start": 157.247,
+          "end": 157.387,
+          "score": 0.893
+        },
+        {
+          "word": "didn't",
+          "start": 157.527,
+          "end": 157.807,
+          "score": 0.692
+        },
+        {
+          "word": "do",
+          "start": 157.867,
+          "end": 158.067,
+          "score": 0.806
+        },
+        {
+          "word": "much",
+          "start": 158.208,
+          "end": 158.408,
+          "score": 0.866
+        },
+        {
+          "word": "more.",
+          "start": 158.508,
+          "end": 158.788,
+          "score": 0.798
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 159.308,
+      "end": 162.469,
+      "text": "So you could easily die with an unused rewind.",
+      "words": [
+        {
+          "word": "So",
+          "start": 159.308,
+          "end": 159.508,
+          "score": 0.792
+        },
+        {
+          "word": "you",
+          "start": 159.668,
+          "end": 159.788,
+          "score": 0.785
+        },
+        {
+          "word": "could",
+          "start": 159.808,
+          "end": 159.968,
+          "score": 0.805
+        },
+        {
+          "word": "easily",
+          "start": 160.188,
+          "end": 160.548,
+          "score": 0.711
+        },
+        {
+          "word": "die",
+          "start": 160.688,
+          "end": 161.008,
+          "score": 0.808
+        },
+        {
+          "word": "with",
+          "start": 161.088,
+          "end": 161.228,
+          "score": 0.797
+        },
+        {
+          "word": "an",
+          "start": 161.268,
+          "end": 161.329,
+          "score": 0.748
+        },
+        {
+          "word": "unused",
+          "start": 161.469,
+          "end": 161.909,
+          "score": 0.75
+        },
+        {
+          "word": "rewind.",
+          "start": 161.969,
+          "end": 162.469,
+          "score": 0.91
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 162.889,
+      "end": 165.43,
+      "text": "A superpower you were too scared to spend.",
+      "words": [
+        {
+          "word": "A",
+          "start": 162.889,
+          "end": 162.929,
+          "score": 0.804
+        },
+        {
+          "word": "superpower",
+          "start": 163.029,
+          "end": 163.689,
+          "score": 0.836
+        },
+        {
+          "word": "you",
+          "start": 163.769,
+          "end": 163.889,
+          "score": 0.744
+        },
+        {
+          "word": "were",
+          "start": 163.909,
+          "end": 164.049,
+          "score": 0.707
+        },
+        {
+          "word": "too",
+          "start": 164.169,
+          "end": 164.409,
+          "score": 0.924
+        },
+        {
+          "word": "scared",
+          "start": 164.53,
+          "end": 164.89,
+          "score": 0.798
+        },
+        {
+          "word": "to",
+          "start": 164.93,
+          "end": 165.03,
+          "score": 0.786
+        },
+        {
+          "word": "spend.",
+          "start": 165.09,
+          "end": 165.43,
+          "score": 0.929
+        }
+      ],
+      "avg_logprob": -0.06529625150852086
+    },
+    {
+      "start": 166.09,
+      "end": 168.872,
+      "text": " But let's say one day it finally happens.",
+      "words": [
+        {
+          "word": "But",
+          "start": 166.09,
+          "end": 166.25,
+          "score": 0.918
+        },
+        {
+          "word": "let's",
+          "start": 166.49,
+          "end": 166.71,
+          "score": 0.792
+        },
+        {
+          "word": "say",
+          "start": 166.77,
+          "end": 166.951,
+          "score": 0.781
+        },
+        {
+          "word": "one",
+          "start": 167.131,
+          "end": 167.251,
+          "score": 0.69
+        },
+        {
+          "word": "day",
+          "start": 167.291,
+          "end": 167.531,
+          "score": 0.635
+        },
+        {
+          "word": "it",
+          "start": 167.731,
+          "end": 167.811,
+          "score": 0.822
+        },
+        {
+          "word": "finally",
+          "start": 167.971,
+          "end": 168.392,
+          "score": 0.803
+        },
+        {
+          "word": "happens.",
+          "start": 168.432,
+          "end": 168.872,
+          "score": 0.909
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 169.372,
+      "end": 172.434,
+      "text": "Something goes horribly wrong and you press the button.",
+      "words": [
+        {
+          "word": "Something",
+          "start": 169.372,
+          "end": 169.712,
+          "score": 0.85
+        },
+        {
+          "word": "goes",
+          "start": 169.772,
+          "end": 169.993,
+          "score": 0.717
+        },
+        {
+          "word": "horribly",
+          "start": 170.193,
+          "end": 170.673,
+          "score": 0.852
+        },
+        {
+          "word": "wrong",
+          "start": 170.733,
+          "end": 171.033,
+          "score": 0.624
+        },
+        {
+          "word": "and",
+          "start": 171.394,
+          "end": 171.494,
+          "score": 0.821
+        },
+        {
+          "word": "you",
+          "start": 171.514,
+          "end": 171.654,
+          "score": 0.936
+        },
+        {
+          "word": "press",
+          "start": 171.714,
+          "end": 172.014,
+          "score": 0.823
+        },
+        {
+          "word": "the",
+          "start": 172.034,
+          "end": 172.114,
+          "score": 0.902
+        },
+        {
+          "word": "button.",
+          "start": 172.154,
+          "end": 172.434,
+          "score": 0.852
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 172.875,
+      "end": 175.036,
+      "text": "You wake up that morning and it works.",
+      "words": [
+        {
+          "word": "You",
+          "start": 172.875,
+          "end": 173.015,
+          "score": 0.906
+        },
+        {
+          "word": "wake",
+          "start": 173.055,
+          "end": 173.255,
+          "score": 0.817
+        },
+        {
+          "word": "up",
+          "start": 173.295,
+          "end": 173.375,
+          "score": 0.91
+        },
+        {
+          "word": "that",
+          "start": 173.415,
+          "end": 173.575,
+          "score": 0.664
+        },
+        {
+          "word": "morning",
+          "start": 173.635,
+          "end": 173.955,
+          "score": 0.67
+        },
+        {
+          "word": "and",
+          "start": 174.275,
+          "end": 174.375,
+          "score": 0.966
+        },
+        {
+          "word": "it",
+          "start": 174.416,
+          "end": 174.496,
+          "score": 0.68
+        },
+        {
+          "word": "works.",
+          "start": 174.616,
+          "end": 175.036,
+          "score": 0.762
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 175.416,
+      "end": 176.137,
+      "text": "You stop it.",
+      "words": [
+        {
+          "word": "You",
+          "start": 175.416,
+          "end": 175.596,
+          "score": 0.763
+        },
+        {
+          "word": "stop",
+          "start": 175.656,
+          "end": 175.997,
+          "score": 0.928
+        },
+        {
+          "word": "it.",
+          "start": 176.057,
+          "end": 176.137,
+          "score": 0.853
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 176.797,
+      "end": 177.658,
+      "text": "Everyone is safe.",
+      "words": [
+        {
+          "word": "Everyone",
+          "start": 176.797,
+          "end": 177.177,
+          "score": 0.849
+        },
+        {
+          "word": "is",
+          "start": 177.217,
+          "end": 177.297,
+          "score": 0.546
+        },
+        {
+          "word": "safe.",
+          "start": 177.377,
+          "end": 177.658,
+          "score": 0.85
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 178.318,
+      "end": 181.28,
+      "text": "But here's the strange part nobody tells you about.",
+      "words": [
+        {
+          "word": "But",
+          "start": 178.318,
+          "end": 178.438,
+          "score": 0.843
+        },
+        {
+          "word": "here's",
+          "start": 178.518,
+          "end": 178.818,
+          "score": 0.659
+        },
+        {
+          "word": "the",
+          "start": 178.858,
+          "end": 178.979,
+          "score": 0.882
+        },
+        {
+          "word": "strange",
+          "start": 179.039,
+          "end": 179.479,
+          "score": 0.825
+        },
+        {
+          "word": "part",
+          "start": 179.559,
+          "end": 179.859,
+          "score": 0.838
+        },
+        {
+          "word": "nobody",
+          "start": 179.999,
+          "end": 180.439,
+          "score": 0.898
+        },
+        {
+          "word": "tells",
+          "start": 180.5,
+          "end": 180.76,
+          "score": 0.822
+        },
+        {
+          "word": "you",
+          "start": 180.78,
+          "end": 180.9,
+          "score": 0.883
+        },
+        {
+          "word": "about.",
+          "start": 180.96,
+          "end": 181.28,
+          "score": 0.86
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 182.021,
+      "end": 184.822,
+      "text": "The first version of that day still happened.",
+      "words": [
+        {
+          "word": "The",
+          "start": 182.021,
+          "end": 182.121,
+          "score": 0.872
+        },
+        {
+          "word": "first",
+          "start": 182.241,
+          "end": 182.541,
+          "score": 0.759
+        },
+        {
+          "word": "version",
+          "start": 182.601,
+          "end": 182.941,
+          "score": 0.854
+        },
+        {
+          "word": "of",
+          "start": 182.981,
+          "end": 183.061,
+          "score": 0.82
+        },
+        {
+          "word": "that",
+          "start": 183.101,
+          "end": 183.281,
+          "score": 0.801
+        },
+        {
+          "word": "day",
+          "start": 183.341,
+          "end": 183.582,
+          "score": 0.751
+        },
+        {
+          "word": "still",
+          "start": 183.982,
+          "end": 184.282,
+          "score": 0.855
+        },
+        {
+          "word": "happened.",
+          "start": 184.342,
+          "end": 184.822,
+          "score": 0.862
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 185.463,
+      "end": 185.923,
+      "text": "To you.",
+      "words": [
+        {
+          "word": "To",
+          "start": 185.463,
+          "end": 185.583,
+          "score": 0.852
+        },
+        {
+          "word": "you.",
+          "start": 185.663,
+          "end": 185.923,
+          "score": 0.9
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 186.564,
+      "end": 188.125,
+      "text": "You remember it perfectly.",
+      "words": [
+        {
+          "word": "You",
+          "start": 186.564,
+          "end": 186.744,
+          "score": 0.709
+        },
+        {
+          "word": "remember",
+          "start": 186.784,
+          "end": 187.184,
+          "score": 0.852
+        },
+        {
+          "word": "it",
+          "start": 187.224,
+          "end": 187.304,
+          "score": 0.626
+        },
+        {
+          "word": "perfectly.",
+          "start": 187.484,
+          "end": 188.125,
+          "score": 0.9
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 188.745,
+      "end": 192.728,
+      "text": "The fear, the phone call, what people said and did.",
+      "words": [
+        {
+          "word": "The",
+          "start": 188.745,
+          "end": 188.845,
+          "score": 0.99
+        },
+        {
+          "word": "fear,",
+          "start": 188.985,
+          "end": 189.325,
+          "score": 0.815
+        },
+        {
+          "word": "the",
+          "start": 189.846,
+          "end": 189.946,
+          "score": 0.862
+        },
+        {
+          "word": "phone",
+          "start": 190.026,
+          "end": 190.306,
+          "score": 0.961
+        },
+        {
+          "word": "call,",
+          "start": 190.366,
+          "end": 190.726,
+          "score": 0.917
+        },
+        {
+          "word": "what",
+          "start": 191.307,
+          "end": 191.427,
+          "score": 0.764
+        },
+        {
+          "word": "people",
+          "start": 191.487,
+          "end": 191.767,
+          "score": 0.697
+        },
+        {
+          "word": "said",
+          "start": 191.867,
+          "end": 192.207,
+          "score": 0.852
+        },
+        {
+          "word": "and",
+          "start": 192.327,
+          "end": 192.447,
+          "score": 0.675
+        },
+        {
+          "word": "did.",
+          "start": 192.507,
+          "end": 192.728,
+          "score": 0.914
+        }
+      ],
+      "avg_logprob": -0.07258818741840652
+    },
+    {
+      "start": 193.557,
+      "end": 194.917,
+      "text": " but nobody else does.",
+      "words": [
+        {
+          "word": "but",
+          "start": 193.557,
+          "end": 193.697,
+          "score": 0.84
+        },
+        {
+          "word": "nobody",
+          "start": 193.837,
+          "end": 194.217,
+          "score": 0.868
+        },
+        {
+          "word": "else",
+          "start": 194.357,
+          "end": 194.557,
+          "score": 0.668
+        },
+        {
+          "word": "does.",
+          "start": 194.617,
+          "end": 194.917,
+          "score": 0.801
+        }
+      ],
+      "avg_logprob": -0.04919848118263941
+    },
+    {
+      "start": 195.578,
+      "end": 199.559,
+      "text": "You'll carry a day that, for everyone else, never existed.",
+      "words": [
+        {
+          "word": "You'll",
+          "start": 195.578,
+          "end": 195.818,
+          "score": 0.804
+        },
+        {
+          "word": "carry",
+          "start": 195.858,
+          "end": 196.198,
+          "score": 0.943
+        },
+        {
+          "word": "a",
+          "start": 196.258,
+          "end": 196.318,
+          "score": 0.668
+        },
+        {
+          "word": "day",
+          "start": 196.358,
+          "end": 196.638,
+          "score": 0.788
+        },
+        {
+          "word": "that,",
+          "start": 196.718,
+          "end": 196.938,
+          "score": 0.914
+        },
+        {
+          "word": "for",
+          "start": 197.158,
+          "end": 197.298,
+          "score": 0.893
+        },
+        {
+          "word": "everyone",
+          "start": 197.418,
+          "end": 197.778,
+          "score": 0.918
+        },
+        {
+          "word": "else,",
+          "start": 197.858,
+          "end": 198.078,
+          "score": 0.792
+        },
+        {
+          "word": "never",
+          "start": 198.659,
+          "end": 198.919,
+          "score": 0.873
+        },
+        {
+          "word": "existed.",
+          "start": 198.999,
+          "end": 199.559,
+          "score": 0.93
+        }
+      ],
+      "avg_logprob": -0.04919848118263941
+    },
+    {
+      "start": 200.079,
+      "end": 201.66,
+      "text": "And it's not just the bad parts.",
+      "words": [
+        {
+          "word": "And",
+          "start": 200.079,
+          "end": 200.179,
+          "score": 0.811
+        },
+        {
+          "word": "it's",
+          "start": 200.219,
+          "end": 200.339,
+          "score": 0.853
+        },
+        {
+          "word": "not",
+          "start": 200.399,
+          "end": 200.579,
+          "score": 0.908
+        },
+        {
+          "word": "just",
+          "start": 200.619,
+          "end": 200.819,
+          "score": 0.716
+        },
+        {
+          "word": "the",
+          "start": 200.859,
+          "end": 200.939,
+          "score": 0.833
+        },
+        {
+          "word": "bad",
+          "start": 200.999,
+          "end": 201.24,
+          "score": 0.853
+        },
+        {
+          "word": "parts.",
+          "start": 201.3,
+          "end": 201.66,
+          "score": 0.864
+        }
+      ],
+      "avg_logprob": -0.04919848118263941
+    },
+    {
+      "start": 202.28,
+      "end": 205.161,
+      "text": "Maybe that morning, your friend told you something important.",
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 202.28,
+          "end": 202.5,
+          "score": 0.983
+        },
+        {
+          "word": "that",
+          "start": 202.54,
+          "end": 202.7,
+          "score": 0.832
+        },
+        {
+          "word": "morning,",
+          "start": 202.76,
+          "end": 203.14,
+          "score": 0.694
+        },
+        {
+          "word": "your",
+          "start": 203.3,
+          "end": 203.46,
+          "score": 0.854
+        },
+        {
+          "word": "friend",
+          "start": 203.54,
+          "end": 203.78,
+          "score": 0.794
+        },
+        {
+          "word": "told",
+          "start": 203.84,
+          "end": 204.04,
+          "score": 0.816
+        },
+        {
+          "word": "you",
+          "start": 204.08,
+          "end": 204.2,
+          "score": 0.886
+        },
+        {
+          "word": "something",
+          "start": 204.24,
+          "end": 204.561,
+          "score": 0.807
+        },
+        {
+          "word": "important.",
+          "start": 204.621,
+          "end": 205.161,
+          "score": 0.95
+        }
+      ],
+      "avg_logprob": -0.04919848118263941
+    },
+    {
+      "start": 205.681,
+      "end": 208.322,
+      "text": "Maybe someone said, I love you for the first time.",
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 205.681,
+          "end": 205.921,
+          "score": 0.933
+        },
+        {
+          "word": "someone",
+          "start": 205.981,
+          "end": 206.301,
+          "score": 0.824
+        },
+        {
+          "word": "said,",
+          "start": 206.361,
+          "end": 206.601,
+          "score": 0.856
+        },
+        {
+          "word": "I",
+          "start": 206.821,
+          "end": 206.901,
+          "score": 0.765
+        },
+        {
+          "word": "love",
+          "start": 206.961,
+          "end": 207.181,
+          "score": 0.901
+        },
+        {
+          "word": "you",
+          "start": 207.221,
+          "end": 207.342,
+          "score": 0.964
+        },
+        {
+          "word": "for",
+          "start": 207.442,
+          "end": 207.542,
+          "score": 0.845
+        },
+        {
+          "word": "the",
+          "start": 207.582,
+          "end": 207.662,
+          "score": 0.911
+        },
+        {
+          "word": "first",
+          "start": 207.722,
+          "end": 207.962,
+          "score": 0.658
+        },
+        {
+          "word": "time.",
+          "start": 208.022,
+          "end": 208.322,
+          "score": 0.9
+        }
+      ],
+      "avg_logprob": -0.04919848118263941
+    },
+    {
+      "start": 208.962,
+      "end": 212.043,
+      "text": " In the new version of the day, they might not say it at all.",
+      "words": [
+        {
+          "word": "In",
+          "start": 208.962,
+          "end": 209.022,
+          "score": 0.999
+        },
+        {
+          "word": "the",
+          "start": 209.062,
+          "end": 209.162,
+          "score": 0.676
+        },
+        {
+          "word": "new",
+          "start": 209.222,
+          "end": 209.402,
+          "score": 0.834
+        },
+        {
+          "word": "version",
+          "start": 209.442,
+          "end": 209.782,
+          "score": 0.895
+        },
+        {
+          "word": "of",
+          "start": 209.822,
+          "end": 209.882,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 209.922,
+          "end": 210.002,
+          "score": 0.831
+        },
+        {
+          "word": "day,",
+          "start": 210.042,
+          "end": 210.283,
+          "score": 0.737
+        },
+        {
+          "word": "they",
+          "start": 210.683,
+          "end": 210.823,
+          "score": 0.719
+        },
+        {
+          "word": "might",
+          "start": 210.863,
+          "end": 211.043,
+          "score": 0.809
+        },
+        {
+          "word": "not",
+          "start": 211.083,
+          "end": 211.243,
+          "score": 0.821
+        },
+        {
+          "word": "say",
+          "start": 211.323,
+          "end": 211.503,
+          "score": 0.838
+        },
+        {
+          "word": "it",
+          "start": 211.563,
+          "end": 211.623,
+          "score": 0.728
+        },
+        {
+          "word": "at",
+          "start": 211.663,
+          "end": 211.723,
+          "score": 0.747
+        },
+        {
+          "word": "all.",
+          "start": 211.883,
+          "end": 212.043,
+          "score": 0.788
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 212.563,
+      "end": 215.364,
+      "text": "You're the only person who'll ever remember it.",
+      "words": [
+        {
+          "word": "You're",
+          "start": 212.563,
+          "end": 212.804,
+          "score": 0.764
+        },
+        {
+          "word": "the",
+          "start": 212.844,
+          "end": 212.944,
+          "score": 0.669
+        },
+        {
+          "word": "only",
+          "start": 213.184,
+          "end": 213.464,
+          "score": 0.605
+        },
+        {
+          "word": "person",
+          "start": 213.564,
+          "end": 214.004,
+          "score": 0.861
+        },
+        {
+          "word": "who'll",
+          "start": 214.064,
+          "end": 214.304,
+          "score": 0.793
+        },
+        {
+          "word": "ever",
+          "start": 214.524,
+          "end": 214.724,
+          "score": 0.644
+        },
+        {
+          "word": "remember",
+          "start": 214.784,
+          "end": 215.224,
+          "score": 0.754
+        },
+        {
+          "word": "it.",
+          "start": 215.284,
+          "end": 215.364,
+          "score": 0.835
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 215.925,
+      "end": 218.986,
+      "text": "So, the rewind doesn't just undo the bad things.",
+      "words": [
+        {
+          "word": "So,",
+          "start": 215.925,
+          "end": 216.125,
+          "score": 0.884
+        },
+        {
+          "word": "the",
+          "start": 216.325,
+          "end": 216.445,
+          "score": 0.771
+        },
+        {
+          "word": "rewind",
+          "start": 216.505,
+          "end": 216.985,
+          "score": 0.858
+        },
+        {
+          "word": "doesn't",
+          "start": 217.105,
+          "end": 217.405,
+          "score": 0.752
+        },
+        {
+          "word": "just",
+          "start": 217.445,
+          "end": 217.645,
+          "score": 0.712
+        },
+        {
+          "word": "undo",
+          "start": 217.785,
+          "end": 218.146,
+          "score": 0.811
+        },
+        {
+          "word": "the",
+          "start": 218.206,
+          "end": 218.306,
+          "score": 0.666
+        },
+        {
+          "word": "bad",
+          "start": 218.346,
+          "end": 218.606,
+          "score": 0.895
+        },
+        {
+          "word": "things.",
+          "start": 218.646,
+          "end": 218.986,
+          "score": 0.956
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 219.546,
+      "end": 221.827,
+      "text": "It erases everything else that happened too.",
+      "words": [
+        {
+          "word": "It",
+          "start": 219.546,
+          "end": 219.626,
+          "score": 0.504
+        },
+        {
+          "word": "erases",
+          "start": 219.666,
+          "end": 220.106,
+          "score": 0.829
+        },
+        {
+          "word": "everything",
+          "start": 220.366,
+          "end": 220.747,
+          "score": 0.839
+        },
+        {
+          "word": "else",
+          "start": 220.827,
+          "end": 220.987,
+          "score": 0.922
+        },
+        {
+          "word": "that",
+          "start": 221.027,
+          "end": 221.167,
+          "score": 0.79
+        },
+        {
+          "word": "happened",
+          "start": 221.207,
+          "end": 221.527,
+          "score": 0.888
+        },
+        {
+          "word": "too.",
+          "start": 221.567,
+          "end": 221.827,
+          "score": 0.906
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 222.507,
+      "end": 225.808,
+      "text": "So, what's the smartest way to use one rewind?",
+      "words": [
+        {
+          "word": "So,",
+          "start": 222.507,
+          "end": 222.747,
+          "score": 0.941
+        },
+        {
+          "word": "what's",
+          "start": 223.207,
+          "end": 223.428,
+          "score": 0.869
+        },
+        {
+          "word": "the",
+          "start": 223.468,
+          "end": 223.588,
+          "score": 0.855
+        },
+        {
+          "word": "smartest",
+          "start": 223.688,
+          "end": 224.188,
+          "score": 0.881
+        },
+        {
+          "word": "way",
+          "start": 224.268,
+          "end": 224.448,
+          "score": 0.862
+        },
+        {
+          "word": "to",
+          "start": 224.508,
+          "end": 224.608,
+          "score": 0.782
+        },
+        {
+          "word": "use",
+          "start": 224.768,
+          "end": 224.928,
+          "score": 0.667
+        },
+        {
+          "word": "one",
+          "start": 225.128,
+          "end": 225.248,
+          "score": 0.627
+        },
+        {
+          "word": "rewind?",
+          "start": 225.308,
+          "end": 225.808,
+          "score": 0.915
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 226.349,
+      "end": 227.329,
+      "text": "Maybe not on money.",
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 226.349,
+          "end": 226.609,
+          "score": 0.934
+        },
+        {
+          "word": "not",
+          "start": 226.649,
+          "end": 226.829,
+          "score": 0.753
+        },
+        {
+          "word": "on",
+          "start": 226.909,
+          "end": 226.989,
+          "score": 0.855
+        },
+        {
+          "word": "money.",
+          "start": 227.049,
+          "end": 227.329,
+          "score": 0.717
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 227.829,
+      "end": 229.37,
+      "text": "Maybe not even on an emergency.",
+      "words": [
+        {
+          "word": "Maybe",
+          "start": 227.829,
+          "end": 228.069,
+          "score": 0.905
+        },
+        {
+          "word": "not",
+          "start": 228.109,
+          "end": 228.249,
+          "score": 0.925
+        },
+        {
+          "word": "even",
+          "start": 228.309,
+          "end": 228.49,
+          "score": 0.752
+        },
+        {
+          "word": "on",
+          "start": 228.55,
+          "end": 228.65,
+          "score": 0.719
+        },
+        {
+          "word": "an",
+          "start": 228.67,
+          "end": 228.71,
+          "score": 0.99
+        },
+        {
+          "word": "emergency.",
+          "start": 228.77,
+          "end": 229.37,
+          "score": 0.921
+        }
+      ],
+      "avg_logprob": -0.05196308195590973
+    },
+    {
+      "start": 229.95,
+      "end": 233.752,
+      "text": " Some people say the best use is the one nobody expects.",
+      "words": [
+        {
+          "word": "Some",
+          "start": 229.95,
+          "end": 230.13,
+          "score": 0.751
+        },
+        {
+          "word": "people",
+          "start": 230.17,
+          "end": 230.45,
+          "score": 0.801
+        },
+        {
+          "word": "say",
+          "start": 230.51,
+          "end": 230.771,
+          "score": 0.764
+        },
+        {
+          "word": "the",
+          "start": 230.971,
+          "end": 231.071,
+          "score": 0.846
+        },
+        {
+          "word": "best",
+          "start": 231.191,
+          "end": 231.491,
+          "score": 0.798
+        },
+        {
+          "word": "use",
+          "start": 231.691,
+          "end": 231.871,
+          "score": 0.878
+        },
+        {
+          "word": "is",
+          "start": 232.111,
+          "end": 232.171,
+          "score": 0.909
+        },
+        {
+          "word": "the",
+          "start": 232.231,
+          "end": 232.311,
+          "score": 0.986
+        },
+        {
+          "word": "one",
+          "start": 232.452,
+          "end": 232.572,
+          "score": 0.5
+        },
+        {
+          "word": "nobody",
+          "start": 232.732,
+          "end": 233.172,
+          "score": 0.865
+        },
+        {
+          "word": "expects.",
+          "start": 233.252,
+          "end": 233.752,
+          "score": 0.832
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 234.353,
+      "end": 236.554,
+      "text": "Wait for a day that goes perfectly.",
+      "words": [
+        {
+          "word": "Wait",
+          "start": 234.353,
+          "end": 234.573,
+          "score": 0.853
+        },
+        {
+          "word": "for",
+          "start": 234.633,
+          "end": 234.793,
+          "score": 0.9
+        },
+        {
+          "word": "a",
+          "start": 234.853,
+          "end": 234.873,
+          "score": 0.999
+        },
+        {
+          "word": "day",
+          "start": 234.933,
+          "end": 235.153,
+          "score": 0.616
+        },
+        {
+          "word": "that",
+          "start": 235.233,
+          "end": 235.373,
+          "score": 0.876
+        },
+        {
+          "word": "goes",
+          "start": 235.433,
+          "end": 235.693,
+          "score": 0.776
+        },
+        {
+          "word": "perfectly.",
+          "start": 235.914,
+          "end": 236.554,
+          "score": 0.885
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 237.114,
+      "end": 237.574,
+      "text": "A wedding.",
+      "words": [
+        {
+          "word": "A",
+          "start": 237.114,
+          "end": 237.134,
+          "score": 1.0
+        },
+        {
+          "word": "wedding.",
+          "start": 237.214,
+          "end": 237.574,
+          "score": 0.876
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 238.035,
+      "end": 238.455,
+      "text": "A birth.",
+      "words": [
+        {
+          "word": "A",
+          "start": 238.035,
+          "end": 238.075,
+          "score": 0.588
+        },
+        {
+          "word": "birth.",
+          "start": 238.135,
+          "end": 238.455,
+          "score": 0.743
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 239.035,
+      "end": 240.816,
+      "text": "A day when everything is right.",
+      "words": [
+        {
+          "word": "A",
+          "start": 239.035,
+          "end": 239.055,
+          "score": 1.0
+        },
+        {
+          "word": "day",
+          "start": 239.135,
+          "end": 239.355,
+          "score": 0.751
+        },
+        {
+          "word": "when",
+          "start": 239.436,
+          "end": 239.596,
+          "score": 0.876
+        },
+        {
+          "word": "everything",
+          "start": 239.896,
+          "end": 240.336,
+          "score": 0.82
+        },
+        {
+          "word": "is",
+          "start": 240.396,
+          "end": 240.476,
+          "score": 0.936
+        },
+        {
+          "word": "right.",
+          "start": 240.576,
+          "end": 240.816,
+          "score": 0.896
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 241.217,
+      "end": 245.039,
+      "text": "And at the end of it, press the button and live it all over again.",
+      "words": [
+        {
+          "word": "And",
+          "start": 241.217,
+          "end": 241.317,
+          "score": 0.703
+        },
+        {
+          "word": "at",
+          "start": 241.357,
+          "end": 241.417,
+          "score": 0.75
+        },
+        {
+          "word": "the",
+          "start": 241.437,
+          "end": 241.537,
+          "score": 0.722
+        },
+        {
+          "word": "end",
+          "start": 241.597,
+          "end": 241.737,
+          "score": 0.722
+        },
+        {
+          "word": "of",
+          "start": 241.777,
+          "end": 241.837,
+          "score": 0.75
+        },
+        {
+          "word": "it,",
+          "start": 241.917,
+          "end": 241.997,
+          "score": 0.842
+        },
+        {
+          "word": "press",
+          "start": 242.337,
+          "end": 242.617,
+          "score": 0.754
+        },
+        {
+          "word": "the",
+          "start": 242.657,
+          "end": 242.737,
+          "score": 0.872
+        },
+        {
+          "word": "button",
+          "start": 242.777,
+          "end": 243.098,
+          "score": 0.836
+        },
+        {
+          "word": "and",
+          "start": 243.498,
+          "end": 243.598,
+          "score": 0.811
+        },
+        {
+          "word": "live",
+          "start": 243.698,
+          "end": 243.898,
+          "score": 0.902
+        },
+        {
+          "word": "it",
+          "start": 243.938,
+          "end": 243.998,
+          "score": 0.749
+        },
+        {
+          "word": "all",
+          "start": 244.258,
+          "end": 244.438,
+          "score": 0.764
+        },
+        {
+          "word": "over",
+          "start": 244.518,
+          "end": 244.719,
+          "score": 0.601
+        },
+        {
+          "word": "again.",
+          "start": 244.819,
+          "end": 245.039,
+          "score": 0.959
+        }
+      ],
+      "avg_logprob": -0.04094815721698836
+    },
+    {
+      "start": 245.659,
+      "end": 247.783,
+      "text": " But maybe the real lesson is simpler.",
+      "words": [
+        {
+          "word": "But",
+          "start": 245.659,
+          "end": 245.799,
+          "score": 0.871
+        },
+        {
+          "word": "maybe",
+          "start": 246.08,
+          "end": 246.34,
+          "score": 0.901
+        },
+        {
+          "word": "the",
+          "start": 246.381,
+          "end": 246.481,
+          "score": 0.699
+        },
+        {
+          "word": "real",
+          "start": 246.581,
+          "end": 246.801,
+          "score": 0.81
+        },
+        {
+          "word": "lesson",
+          "start": 246.861,
+          "end": 247.182,
+          "score": 0.838
+        },
+        {
+          "word": "is",
+          "start": 247.222,
+          "end": 247.302,
+          "score": 0.814
+        },
+        {
+          "word": "simpler.",
+          "start": 247.342,
+          "end": 247.783,
+          "score": 0.892
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 248.244,
+      "end": 250.789,
+      "text": "You already get something a lot like a rewind.",
+      "words": [
+        {
+          "word": "You",
+          "start": 248.244,
+          "end": 248.425,
+          "score": 0.941
+        },
+        {
+          "word": "already",
+          "start": 248.565,
+          "end": 248.905,
+          "score": 0.864
+        },
+        {
+          "word": "get",
+          "start": 248.966,
+          "end": 249.166,
+          "score": 0.788
+        },
+        {
+          "word": "something",
+          "start": 249.226,
+          "end": 249.567,
+          "score": 0.864
+        },
+        {
+          "word": "a",
+          "start": 249.607,
+          "end": 249.647,
+          "score": 0.536
+        },
+        {
+          "word": "lot",
+          "start": 249.727,
+          "end": 249.968,
+          "score": 0.727
+        },
+        {
+          "word": "like",
+          "start": 250.008,
+          "end": 250.168,
+          "score": 0.831
+        },
+        {
+          "word": "a",
+          "start": 250.208,
+          "end": 250.248,
+          "score": 0.5
+        },
+        {
+          "word": "rewind.",
+          "start": 250.308,
+          "end": 250.789,
+          "score": 0.938
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 251.29,
+      "end": 252.733,
+      "text": "It's called tomorrow.",
+      "words": [
+        {
+          "word": "It's",
+          "start": 251.29,
+          "end": 251.41,
+          "score": 0.862
+        },
+        {
+          "word": "called",
+          "start": 251.47,
+          "end": 251.811,
+          "score": 0.795
+        },
+        {
+          "word": "tomorrow.",
+          "start": 252.172,
+          "end": 252.733,
+          "score": 0.873
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 253.234,
+      "end": 254.637,
+      "text": "You can't undo today.",
+      "words": [
+        {
+          "word": "You",
+          "start": 253.234,
+          "end": 253.354,
+          "score": 0.999
+        },
+        {
+          "word": "can't",
+          "start": 253.434,
+          "end": 253.755,
+          "score": 0.712
+        },
+        {
+          "word": "undo",
+          "start": 253.895,
+          "end": 254.196,
+          "score": 0.857
+        },
+        {
+          "word": "today.",
+          "start": 254.276,
+          "end": 254.637,
+          "score": 0.731
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 255.057,
+      "end": 258.304,
+      "text": "But every morning, you get to wake up and try again.",
+      "words": [
+        {
+          "word": "But",
+          "start": 255.057,
+          "end": 255.198,
+          "score": 0.833
+        },
+        {
+          "word": "every",
+          "start": 255.358,
+          "end": 255.578,
+          "score": 0.846
+        },
+        {
+          "word": "morning,",
+          "start": 255.639,
+          "end": 255.999,
+          "score": 0.822
+        },
+        {
+          "word": "you",
+          "start": 256.32,
+          "end": 256.46,
+          "score": 0.925
+        },
+        {
+          "word": "get",
+          "start": 256.48,
+          "end": 256.6,
+          "score": 0.774
+        },
+        {
+          "word": "to",
+          "start": 256.64,
+          "end": 256.741,
+          "score": 0.645
+        },
+        {
+          "word": "wake",
+          "start": 256.821,
+          "end": 257.061,
+          "score": 0.883
+        },
+        {
+          "word": "up",
+          "start": 257.182,
+          "end": 257.262,
+          "score": 0.997
+        },
+        {
+          "word": "and",
+          "start": 257.542,
+          "end": 257.642,
+          "score": 0.672
+        },
+        {
+          "word": "try",
+          "start": 257.703,
+          "end": 257.963,
+          "score": 0.869
+        },
+        {
+          "word": "again.",
+          "start": 258.043,
+          "end": 258.304,
+          "score": 0.918
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 258.985,
+      "end": 260.588,
+      "text": "So here's my question for you.",
+      "words": [
+        {
+          "word": "So",
+          "start": 258.985,
+          "end": 259.145,
+          "score": 0.875
+        },
+        {
+          "word": "here's",
+          "start": 259.386,
+          "end": 259.646,
+          "score": 0.664
+        },
+        {
+          "word": "my",
+          "start": 259.686,
+          "end": 259.787,
+          "score": 0.834
+        },
+        {
+          "word": "question",
+          "start": 259.827,
+          "end": 260.187,
+          "score": 0.688
+        },
+        {
+          "word": "for",
+          "start": 260.247,
+          "end": 260.408,
+          "score": 0.863
+        },
+        {
+          "word": "you.",
+          "start": 260.468,
+          "end": 260.588,
+          "score": 0.916
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 261.089,
+      "end": 264.416,
+      "text": "If you had one rewind, what day would you use it on?",
+      "words": [
+        {
+          "word": "If",
+          "start": 261.089,
+          "end": 261.169,
+          "score": 0.768
+        },
+        {
+          "word": "you",
+          "start": 261.209,
+          "end": 261.37,
+          "score": 0.919
+        },
+        {
+          "word": "had",
+          "start": 261.41,
+          "end": 261.61,
+          "score": 0.687
+        },
+        {
+          "word": "one",
+          "start": 261.931,
+          "end": 262.051,
+          "score": 0.612
+        },
+        {
+          "word": "rewind,",
+          "start": 262.151,
+          "end": 262.712,
+          "score": 0.894
+        },
+        {
+          "word": "what",
+          "start": 263.113,
+          "end": 263.273,
+          "score": 0.756
+        },
+        {
+          "word": "day",
+          "start": 263.353,
+          "end": 263.534,
+          "score": 0.763
+        },
+        {
+          "word": "would",
+          "start": 263.574,
+          "end": 263.734,
+          "score": 0.801
+        },
+        {
+          "word": "you",
+          "start": 263.754,
+          "end": 263.854,
+          "score": 0.795
+        },
+        {
+          "word": "use",
+          "start": 263.975,
+          "end": 264.115,
+          "score": 0.745
+        },
+        {
+          "word": "it",
+          "start": 264.155,
+          "end": 264.195,
+          "score": 1.0
+        },
+        {
+          "word": "on?",
+          "start": 264.315,
+          "end": 264.416,
+          "score": 0.803
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 264.896,
+      "end": 265.818,
+      "text": "Tell me in the comments.",
+      "words": [
+        {
+          "word": "Tell",
+          "start": 264.896,
+          "end": 265.057,
+          "score": 0.808
+        },
+        {
+          "word": "me",
+          "start": 265.097,
+          "end": 265.157,
+          "score": 0.751
+        },
+        {
+          "word": "in",
+          "start": 265.197,
+          "end": 265.257,
+          "score": 0.748
+        },
+        {
+          "word": "the",
+          "start": 265.277,
+          "end": 265.357,
+          "score": 0.833
+        },
+        {
+          "word": "comments.",
+          "start": 265.397,
+          "end": 265.818,
+          "score": 0.928
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 266.299,
+      "end": 267.722,
+      "text": "And make sure you're subscribed.",
+      "words": [
+        {
+          "word": "And",
+          "start": 266.299,
+          "end": 266.399,
+          "score": 0.787
+        },
+        {
+          "word": "make",
+          "start": 266.46,
+          "end": 266.64,
+          "score": 0.864
+        },
+        {
+          "word": "sure",
+          "start": 266.7,
+          "end": 266.86,
+          "score": 0.876
+        },
+        {
+          "word": "you're",
+          "start": 266.9,
+          "end": 267.081,
+          "score": 0.761
+        },
+        {
+          "word": "subscribed.",
+          "start": 267.121,
+          "end": 267.722,
+          "score": 0.844
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    },
+    {
+      "start": 267.942,
+      "end": 271.65,
+      "text": "Because next time, we're going back a lot further than one day.",
+      "words": [
+        {
+          "word": "Because",
+          "start": 267.942,
+          "end": 268.183,
+          "score": 0.858
+        },
+        {
+          "word": "next",
+          "start": 268.283,
+          "end": 268.483,
+          "score": 0.771
+        },
+        {
+          "word": "time,",
+          "start": 268.544,
+          "end": 268.844,
+          "score": 0.768
+        },
+        {
+          "word": "we're",
+          "start": 269.125,
+          "end": 269.305,
+          "score": 0.899
+        },
+        {
+          "word": "going",
+          "start": 269.345,
+          "end": 269.586,
+          "score": 0.763
+        },
+        {
+          "word": "back",
+          "start": 269.646,
+          "end": 269.886,
+          "score": 0.896
+        },
+        {
+          "word": "a",
+          "start": 270.026,
+          "end": 270.087,
+          "score": 0.643
+        },
+        {
+          "word": "lot",
+          "start": 270.267,
+          "end": 270.527,
+          "score": 0.866
+        },
+        {
+          "word": "further",
+          "start": 270.608,
+          "end": 270.948,
+          "score": 0.815
+        },
+        {
+          "word": "than",
+          "start": 270.988,
+          "end": 271.129,
+          "score": 0.908
+        },
+        {
+          "word": "one",
+          "start": 271.249,
+          "end": 271.369,
+          "score": 0.689
+        },
+        {
+          "word": "day.",
+          "start": 271.429,
+          "end": 271.65,
+          "score": 0.913
+        }
+      ],
+      "avg_logprob": -0.06063119957321569
+    }
+  ],
+  "word_segments": [
+    {
+      "word": "You",
+      "start": 0.071,
+      "end": 0.191,
+      "score": 0.976
+    },
+    {
+      "word": "wake",
+      "start": 0.251,
+      "end": 0.471,
+      "score": 0.882
+    },
+    {
+      "word": "up",
+      "start": 0.591,
+      "end": 0.692,
+      "score": 0.824
+    },
+    {
+      "word": "and",
+      "start": 1.072,
+      "end": 1.232,
+      "score": 0.665
+    },
+    {
+      "word": "there's",
+      "start": 1.332,
+      "end": 1.592,
+      "score": 0.755
+    },
+    {
+      "word": "something",
+      "start": 1.652,
+      "end": 2.033,
+      "score": 0.791
+    },
+    {
+      "word": "new",
+      "start": 2.173,
+      "end": 2.433,
+      "score": 0.908
+    },
+    {
+      "word": "on",
+      "start": 2.513,
+      "end": 2.593,
+      "score": 0.823
+    },
+    {
+      "word": "your",
+      "start": 2.613,
+      "end": 2.773,
+      "score": 0.725
+    },
+    {
+      "word": "wrist.",
+      "start": 2.833,
+      "end": 3.194,
+      "score": 0.863
+    },
+    {
+      "word": "A",
+      "start": 3.834,
+      "end": 3.874,
+      "score": 0.794
+    },
+    {
+      "word": "small",
+      "start": 4.014,
+      "end": 4.455,
+      "score": 0.85
+    },
+    {
+      "word": "silver",
+      "start": 4.655,
+      "end": 5.055,
+      "score": 0.74
+    },
+    {
+      "word": "button",
+      "start": 5.135,
+      "end": 5.456,
+      "score": 0.828
+    },
+    {
+      "word": "and",
+      "start": 6.016,
+      "end": 6.136,
+      "score": 0.715
+    },
+    {
+      "word": "a",
+      "start": 6.176,
+      "end": 6.216,
+      "score": 0.499
+    },
+    {
+      "word": "note",
+      "start": 6.276,
+      "end": 6.517,
+      "score": 0.642
+    },
+    {
+      "word": "next",
+      "start": 6.637,
+      "end": 6.837,
+      "score": 0.834
+    },
+    {
+      "word": "to",
+      "start": 6.857,
+      "end": 6.897,
+      "score": 0.768
+    },
+    {
+      "word": "your",
+      "start": 6.957,
+      "end": 7.097,
+      "score": 0.688
+    },
+    {
+      "word": "bed.",
+      "start": 7.137,
+      "end": 7.417,
+      "score": 0.813
+    },
+    {
+      "word": "It",
+      "start": 8.018,
+      "end": 8.078,
+      "score": 0.999
+    },
+    {
+      "word": "says,",
+      "start": 8.138,
+      "end": 8.418,
+      "score": 0.812
+    },
+    {
+      "word": "you",
+      "start": 9.019,
+      "end": 9.159,
+      "score": 0.818
+    },
+    {
+      "word": "can",
+      "start": 9.179,
+      "end": 9.339,
+      "score": 0.877
+    },
+    {
+      "word": "rewind",
+      "start": 9.399,
+      "end": 9.92,
+      "score": 0.715
+    },
+    {
+      "word": "one",
+      "start": 10.24,
+      "end": 10.36,
+      "score": 0.627
+    },
+    {
+      "word": "day",
+      "start": 10.44,
+      "end": 10.68,
+      "score": 0.841
+    },
+    {
+      "word": "of",
+      "start": 10.74,
+      "end": 10.8,
+      "score": 0.778
+    },
+    {
+      "word": "your",
+      "start": 10.84,
+      "end": 11.0,
+      "score": 0.795
+    },
+    {
+      "word": "life.",
+      "start": 11.061,
+      "end": 11.321,
+      "score": 0.836
+    },
+    {
+      "word": "Press",
+      "start": 11.941,
+      "end": 12.181,
+      "score": 0.829
+    },
+    {
+      "word": "the",
+      "start": 12.201,
+      "end": 12.282,
+      "score": 0.853
+    },
+    {
+      "word": "button",
+      "start": 12.322,
+      "end": 12.622,
+      "score": 0.761
+    },
+    {
+      "word": "and",
+      "start": 12.942,
+      "end": 13.042,
+      "score": 0.796
+    },
+    {
+      "word": "the",
+      "start": 13.062,
+      "end": 13.162,
+      "score": 0.832
+    },
+    {
+      "word": "day",
+      "start": 13.222,
+      "end": 13.403,
+      "score": 0.741
+    },
+    {
+      "word": "starts",
+      "start": 13.483,
+      "end": 13.783,
+      "score": 0.822
+    },
+    {
+      "word": "again",
+      "start": 13.863,
+      "end": 14.163,
+      "score": 0.779
+    },
+    {
+      "word": "from",
+      "start": 14.263,
+      "end": 14.403,
+      "score": 0.714
+    },
+    {
+      "word": "the",
+      "start": 14.443,
+      "end": 14.544,
+      "score": 0.791
+    },
+    {
+      "word": "moment",
+      "start": 14.624,
+      "end": 14.944,
+      "score": 0.721
+    },
+    {
+      "word": "you",
+      "start": 14.984,
+      "end": 15.104,
+      "score": 0.726
+    },
+    {
+      "word": "woke",
+      "start": 15.144,
+      "end": 15.364,
+      "score": 0.848
+    },
+    {
+      "word": "up.",
+      "start": 15.484,
+      "end": 15.584,
+      "score": 0.984
+    },
+    {
+      "word": "You",
+      "start": 16.105,
+      "end": 16.225,
+      "score": 0.847
+    },
+    {
+      "word": "keep",
+      "start": 16.265,
+      "end": 16.525,
+      "score": 0.778
+    },
+    {
+      "word": "every",
+      "start": 16.785,
+      "end": 17.066,
+      "score": 0.616
+    },
+    {
+      "word": "memory.",
+      "start": 17.126,
+      "end": 17.506,
+      "score": 0.872
+    },
+    {
+      "word": "Everyone",
+      "start": 18.067,
+      "end": 18.407,
+      "score": 0.765
+    },
+    {
+      "word": "else",
+      "start": 18.487,
+      "end": 18.707,
+      "score": 0.74
+    },
+    {
+      "word": "forgets.",
+      "start": 18.927,
+      "end": 19.388,
+      "score": 0.875
+    },
+    {
+      "word": "But",
+      "start": 19.968,
+      "end": 20.088,
+      "score": 0.832
+    },
+    {
+      "word": "you",
+      "start": 20.128,
+      "end": 20.228,
+      "score": 0.827
+    },
+    {
+      "word": "can",
+      "start": 20.248,
+      "end": 20.389,
+      "score": 0.944
+    },
+    {
+      "word": "only",
+      "start": 20.589,
+      "end": 20.849,
+      "score": 0.716
+    },
+    {
+      "word": "do",
+      "start": 20.909,
+      "end": 21.049,
+      "score": 0.766
+    },
+    {
+      "word": "it",
+      "start": 21.109,
+      "end": 21.169,
+      "score": 0.749
+    },
+    {
+      "word": "once.",
+      "start": 21.469,
+      "end": 21.71,
+      "score": 0.729
+    },
+    {
+      "word": "Ever.",
+      "start": 22.43,
+      "end": 22.65,
+      "score": 0.865
+    },
+    {
+      "word": "So,",
+      "start": 23.391,
+      "end": 23.611,
+      "score": 0.961
+    },
+    {
+      "word": "here's",
+      "start": 23.831,
+      "end": 24.051,
+      "score": 0.724
+    },
+    {
+      "word": "the",
+      "start": 24.071,
+      "end": 24.152,
+      "score": 0.856
+    },
+    {
+      "word": "question.",
+      "start": 24.172,
+      "end": 24.612,
+      "score": 0.709
+    },
+    {
+      "word": "What",
+      "start": 25.112,
+      "end": 25.232,
+      "score": 0.751
+    },
+    {
+      "word": "would",
+      "start": 25.272,
+      "end": 25.412,
+      "score": 0.894
+    },
+    {
+      "word": "you",
+      "start": 25.432,
+      "end": 25.552,
+      "score": 0.676
+    },
+    {
+      "word": "use",
+      "start": 25.692,
+      "end": 25.852,
+      "score": 0.684
+    },
+    {
+      "word": "it",
+      "start": 25.892,
+      "end": 25.953,
+      "score": 0.75
+    },
+    {
+      "word": "on?",
+      "start": 26.073,
+      "end": 26.193,
+      "score": 0.757
+    },
+    {
+      "word": "And",
+      "start": 26.753,
+      "end": 26.913,
+      "score": 0.661
+    },
+    {
+      "word": "would",
+      "start": 27.233,
+      "end": 27.393,
+      "score": 0.798
+    },
+    {
+      "word": "you",
+      "start": 27.413,
+      "end": 27.533,
+      "score": 0.703
+    },
+    {
+      "word": "even",
+      "start": 27.593,
+      "end": 27.774,
+      "score": 0.835
+    },
+    {
+      "word": "use",
+      "start": 27.894,
+      "end": 28.034,
+      "score": 0.678
+    },
+    {
+      "word": "it",
+      "start": 28.074,
+      "end": 28.134,
+      "score": 0.747
+    },
+    {
+      "word": "at",
+      "start": 28.174,
+      "end": 28.234,
+      "score": 0.748
+    },
+    {
+      "word": "all?",
+      "start": 28.334,
+      "end": 28.494,
+      "score": 0.83
+    },
+    {
+      "word": "Let's",
+      "start": 29.054,
+      "end": 29.234,
+      "score": 0.897
+    },
+    {
+      "word": "find",
+      "start": 29.274,
+      "end": 29.475,
+      "score": 0.708
+    },
+    {
+      "word": "out.",
+      "start": 29.555,
+      "end": 29.675,
+      "score": 0.886
+    },
+    {
+      "word": "First,",
+      "start": 30.335,
+      "end": 30.635,
+      "score": 0.836
+    },
+    {
+      "word": "the",
+      "start": 30.935,
+      "end": 31.035,
+      "score": 0.827
+    },
+    {
+      "word": "rules.",
+      "start": 31.075,
+      "end": 31.436,
+      "score": 0.752
+    },
+    {
+      "word": "The",
+      "start": 31.996,
+      "end": 32.096,
+      "score": 0.997
+    },
+    {
+      "word": "rewind",
+      "start": 32.156,
+      "end": 32.656,
+      "score": 0.833
+    },
+    {
+      "word": "only",
+      "start": 32.856,
+      "end": 33.077,
+      "score": 0.865
+    },
+    {
+      "word": "goes",
+      "start": 33.137,
+      "end": 33.337,
+      "score": 0.67
+    },
+    {
+      "word": "back",
+      "start": 33.417,
+      "end": 33.637,
+      "score": 0.844
+    },
+    {
+      "word": "to",
+      "start": 33.677,
+      "end": 33.777,
+      "score": 0.99
+    },
+    {
+      "word": "the",
+      "start": 33.817,
+      "end": 33.917,
+      "score": 0.831
+    },
+    {
+      "word": "start",
+      "start": 33.997,
+      "end": 34.337,
+      "score": 0.83
+    },
+    {
+      "word": "of",
+      "start": 34.397,
+      "end": 34.477,
+      "score": 0.721
+    },
+    {
+      "word": "the",
+      "start": 34.517,
+      "end": 34.617,
+      "score": 0.993
+    },
+    {
+      "word": "same",
+      "start": 34.738,
+      "end": 35.078,
+      "score": 0.84
+    },
+    {
+      "word": "day.",
+      "start": 35.138,
+      "end": 35.418,
+      "score": 0.75
+    },
+    {
+      "word": "You",
+      "start": 35.838,
+      "end": 35.978,
+      "score": 0.608
+    },
+    {
+      "word": "can't",
+      "start": 36.058,
+      "end": 36.358,
+      "score": 0.709
+    },
+    {
+      "word": "jump",
+      "start": 36.418,
+      "end": 36.659,
+      "score": 0.692
+    },
+    {
+      "word": "back",
+      "start": 36.719,
+      "end": 36.919,
+      "score": 0.886
+    },
+    {
+      "word": "years.",
+      "start": 37.019,
+      "end": 37.439,
+      "score": 0.759
+    },
+    {
+      "word": "You",
+      "start": 37.759,
+      "end": 37.859,
+      "score": 0.834
+    },
+    {
+      "word": "can't",
+      "start": 37.899,
+      "end": 38.139,
+      "score": 0.703
+    },
+    {
+      "word": "fix",
+      "start": 38.26,
+      "end": 38.52,
+      "score": 0.824
+    },
+    {
+      "word": "your",
+      "start": 38.54,
+      "end": 38.7,
+      "score": 0.89
+    },
+    {
+      "word": "whole",
+      "start": 38.78,
+      "end": 39.0,
+      "score": 0.63
+    },
+    {
+      "word": "life.",
+      "start": 39.08,
+      "end": 39.36,
+      "score": 0.834
+    },
+    {
+      "word": "You",
+      "start": 39.88,
+      "end": 40.0,
+      "score": 0.889
+    },
+    {
+      "word": "get",
+      "start": 40.041,
+      "end": 40.181,
+      "score": 0.94
+    },
+    {
+      "word": "one",
+      "start": 40.481,
+      "end": 40.601,
+      "score": 0.822
+    },
+    {
+      "word": "do-over",
+      "start": 40.661,
+      "end": 41.201,
+      "score": 0.788
+    },
+    {
+      "word": "of",
+      "start": 41.341,
+      "end": 41.421,
+      "score": 0.83
+    },
+    {
+      "word": "one",
+      "start": 41.701,
+      "end": 41.862,
+      "score": 0.53
+    },
+    {
+      "word": "single",
+      "start": 42.022,
+      "end": 42.382,
+      "score": 0.806
+    },
+    {
+      "word": "day.",
+      "start": 42.442,
+      "end": 42.722,
+      "score": 0.698
+    },
+    {
+      "word": "And",
+      "start": 43.042,
+      "end": 43.142,
+      "score": 0.668
+    },
+    {
+      "word": "then,",
+      "start": 43.202,
+      "end": 43.442,
+      "score": 0.86
+    },
+    {
+      "word": "the",
+      "start": 43.763,
+      "end": 43.883,
+      "score": 0.72
+    },
+    {
+      "word": "button",
+      "start": 43.943,
+      "end": 44.223,
+      "score": 0.817
+    },
+    {
+      "word": "goes",
+      "start": 44.263,
+      "end": 44.503,
+      "score": 0.745
+    },
+    {
+      "word": "dark",
+      "start": 44.563,
+      "end": 44.863,
+      "score": 0.848
+    },
+    {
+      "word": "forever.",
+      "start": 45.123,
+      "end": 45.564,
+      "score": 0.748
+    },
+    {
+      "word": "So,",
+      "start": 46.344,
+      "end": 46.564,
+      "score": 0.861
+    },
+    {
+      "word": "let's",
+      "start": 46.804,
+      "end": 47.004,
+      "score": 0.875
+    },
+    {
+      "word": "start",
+      "start": 47.044,
+      "end": 47.285,
+      "score": 0.862
+    },
+    {
+      "word": "with",
+      "start": 47.325,
+      "end": 47.445,
+      "score": 0.883
+    },
+    {
+      "word": "the",
+      "start": 47.465,
+      "end": 47.565,
+      "score": 0.825
+    },
+    {
+      "word": "obvious",
+      "start": 47.685,
+      "end": 48.045,
+      "score": 0.845
+    },
+    {
+      "word": "move.",
+      "start": 48.105,
+      "end": 48.365,
+      "score": 0.942
+    },
+    {
+      "word": "Money.",
+      "start": 49.066,
+      "end": 49.366,
+      "score": 0.862
+    },
+    {
+      "word": "Imagine",
+      "start": 49.966,
+      "end": 50.406,
+      "score": 0.813
+    },
+    {
+      "word": "it's",
+      "start": 50.506,
+      "end": 50.647,
+      "score": 0.681
+    },
+    {
+      "word": "a",
+      "start": 50.687,
+      "end": 50.707,
+      "score": 0.999
+    },
+    {
+      "word": "lottery",
+      "start": 50.807,
+      "end": 51.167,
+      "score": 0.919
+    },
+    {
+      "word": "night.",
+      "start": 51.207,
+      "end": 51.447,
+      "score": 0.883
+    },
+    {
+      "word": "You",
+      "start": 51.907,
+      "end": 52.047,
+      "score": 0.777
+    },
+    {
+      "word": "watch",
+      "start": 52.087,
+      "end": 52.347,
+      "score": 0.78
+    },
+    {
+      "word": "the",
+      "start": 52.388,
+      "end": 52.468,
+      "score": 0.893
+    },
+    {
+      "word": "numbers",
+      "start": 52.528,
+      "end": 52.848,
+      "score": 0.889
+    },
+    {
+      "word": "being",
+      "start": 52.908,
+      "end": 53.128,
+      "score": 0.809
+    },
+    {
+      "word": "drawn",
+      "start": 53.168,
+      "end": 53.468,
+      "score": 0.856
+    },
+    {
+      "word": "on",
+      "start": 53.528,
+      "end": 53.608,
+      "score": 0.859
+    },
+    {
+      "word": "TV",
+      "start": 53.668,
+      "end": 54.149,
+      "score": 0.871
+    },
+    {
+      "word": "and",
+      "start": 54.389,
+      "end": 54.469,
+      "score": 0.862
+    },
+    {
+      "word": "you",
+      "start": 54.509,
+      "end": 54.629,
+      "score": 0.917
+    },
+    {
+      "word": "write",
+      "start": 54.669,
+      "end": 54.869,
+      "score": 0.825
+    },
+    {
+      "word": "every",
+      "start": 55.129,
+      "end": 55.409,
+      "score": 0.689
+    },
+    {
+      "word": "single",
+      "start": 55.489,
+      "end": 55.809,
+      "score": 0.75
+    },
+    {
+      "word": "one",
+      "start": 55.909,
+      "end": 55.99,
+      "score": 0.885
+    },
+    {
+      "word": "of",
+      "start": 56.03,
+      "end": 56.09,
+      "score": 0.752
+    },
+    {
+      "word": "them",
+      "start": 56.13,
+      "end": 56.27,
+      "score": 0.842
+    },
+    {
+      "word": "down.",
+      "start": 56.31,
+      "end": 56.61,
+      "score": 0.825
+    },
+    {
+      "word": "Then,",
+      "start": 57.11,
+      "end": 57.35,
+      "score": 0.846
+    },
+    {
+      "word": "you",
+      "start": 57.65,
+      "end": 57.791,
+      "score": 0.989
+    },
+    {
+      "word": "press",
+      "start": 57.851,
+      "end": 58.111,
+      "score": 0.843
+    },
+    {
+      "word": "the",
+      "start": 58.151,
+      "end": 58.231,
+      "score": 0.869
+    },
+    {
+      "word": "button.",
+      "start": 58.271,
+      "end": 58.551,
+      "score": 0.846
+    },
+    {
+      "word": "It's",
+      "start": 59.071,
+      "end": 59.191,
+      "score": 0.765
+    },
+    {
+      "word": "morning",
+      "start": 59.251,
+      "end": 59.552,
+      "score": 0.704
+    },
+    {
+      "word": "again.",
+      "start": 59.592,
+      "end": 59.852,
+      "score": 0.864
+    },
+    {
+      "word": "You",
+      "start": 60.312,
+      "end": 60.452,
+      "score": 0.795
+    },
+    {
+      "word": "walk",
+      "start": 60.512,
+      "end": 60.712,
+      "score": 0.903
+    },
+    {
+      "word": "into",
+      "start": 60.752,
+      "end": 60.952,
+      "score": 0.81
+    },
+    {
+      "word": "a",
+      "start": 60.992,
+      "end": 61.032,
+      "score": 0.499
+    },
+    {
+      "word": "shop,",
+      "start": 61.092,
+      "end": 61.373,
+      "score": 0.927
+    },
+    {
+      "word": "buy",
+      "start": 61.733,
+      "end": 61.933,
+      "score": 0.743
+    },
+    {
+      "word": "one",
+      "start": 62.093,
+      "end": 62.213,
+      "score": 0.743
+    },
+    {
+      "word": "ticket",
+      "start": 62.273,
+      "end": 62.613,
+      "score": 0.886
+    },
+    {
+      "word": "and",
+      "start": 62.873,
+      "end": 62.973,
+      "score": 0.778
+    },
+    {
+      "word": "pick",
+      "start": 63.054,
+      "end": 63.294,
+      "score": 0.81
+    },
+    {
+      "word": "those",
+      "start": 63.434,
+      "end": 63.754,
+      "score": 0.717
+    },
+    {
+      "word": "exact",
+      "start": 63.914,
+      "end": 64.414,
+      "score": 0.858
+    },
+    {
+      "word": "numbers.",
+      "start": 64.494,
+      "end": 64.895,
+      "score": 0.844
+    },
+    {
+      "word": "The",
+      "start": 65.435,
+      "end": 65.515,
+      "score": 0.895
+    },
+    {
+      "word": "odds",
+      "start": 65.595,
+      "end": 65.775,
+      "score": 0.678
+    },
+    {
+      "word": "of",
+      "start": 65.815,
+      "end": 65.875,
+      "score": 0.866
+    },
+    {
+      "word": "winning",
+      "start": 65.915,
+      "end": 66.175,
+      "score": 0.87
+    },
+    {
+      "word": "the",
+      "start": 66.215,
+      "end": 66.315,
+      "score": 0.718
+    },
+    {
+      "word": "biggest",
+      "start": 66.415,
+      "end": 66.736,
+      "score": 0.805
+    },
+    {
+      "word": "jackpot",
+      "start": 66.796,
+      "end": 67.296,
+      "score": 0.911
+    },
+    {
+      "word": "are",
+      "start": 67.416,
+      "end": 67.536,
+      "score": 0.768
+    },
+    {
+      "word": "around",
+      "start": 67.596,
+      "end": 67.916,
+      "score": 0.78
+    },
+    {
+      "word": "1",
+      "start": 68.196,
+      "end": 68.337,
+      "score": 0.214
+    },
+    {
+      "word": "in",
+      "start": 68.497,
+      "end": 68.957,
+      "score": 0.761
+    },
+    {
+      "word": "300",
+      "start": 69.077,
+      "end": 69.357,
+      "score": 0.767
+    },
+    {
+      "word": "million.",
+      "start": 69.457,
+      "end": 69.877,
+      "score": 0.864
+    },
+    {
+      "word": "But",
+      "start": 70.278,
+      "end": 70.398,
+      "score": 0.839
+    },
+    {
+      "word": "for",
+      "start": 70.458,
+      "end": 70.558,
+      "score": 0.974
+    },
+    {
+      "word": "you,",
+      "start": 70.618,
+      "end": 70.838,
+      "score": 0.9
+    },
+    {
+      "word": "they're",
+      "start": 71.258,
+      "end": 71.498,
+      "score": 0.778
+    },
+    {
+      "word": "1",
+      "start": 71.678,
+      "end": 71.818,
+      "score": 0.179
+    },
+    {
+      "word": "in",
+      "start": 71.979,
+      "end": 72.059,
+      "score": 0.808
+    },
+    {
+      "word": "1.",
+      "start": 72.359,
+      "end": 72.479,
+      "score": 0.6
+    },
+    {
+      "word": "It",
+      "start": 72.999,
+      "end": 73.079,
+      "score": 0.813
+    },
+    {
+      "word": "sounds",
+      "start": 73.119,
+      "end": 73.399,
+      "score": 0.753
+    },
+    {
+      "word": "perfect.",
+      "start": 73.519,
+      "end": 73.98,
+      "score": 0.889
+    },
+    {
+      "word": "But",
+      "start": 74.56,
+      "end": 74.7,
+      "score": 0.939
+    },
+    {
+      "word": "think",
+      "start": 75.0,
+      "end": 75.221,
+      "score": 0.763
+    },
+    {
+      "word": "about",
+      "start": 75.261,
+      "end": 75.461,
+      "score": 0.873
+    },
+    {
+      "word": "what",
+      "start": 75.501,
+      "end": 75.621,
+      "score": 0.762
+    },
+    {
+      "word": "you",
+      "start": 75.661,
+      "end": 75.781,
+      "score": 0.918
+    },
+    {
+      "word": "just",
+      "start": 75.801,
+      "end": 76.001,
+      "score": 0.721
+    },
+    {
+      "word": "did.",
+      "start": 76.061,
+      "end": 76.341,
+      "score": 0.769
+    },
+    {
+      "word": "You",
+      "start": 76.842,
+      "end": 77.042,
+      "score": 0.796
+    },
+    {
+      "word": "used",
+      "start": 77.202,
+      "end": 77.382,
+      "score": 0.837
+    },
+    {
+      "word": "your",
+      "start": 77.422,
+      "end": 77.602,
+      "score": 0.808
+    },
+    {
+      "word": "only",
+      "start": 77.823,
+      "end": 78.103,
+      "score": 0.755
+    },
+    {
+      "word": "rewind",
+      "start": 78.183,
+      "end": 78.723,
+      "score": 0.85
+    },
+    {
+      "word": "ever",
+      "start": 79.084,
+      "end": 79.324,
+      "score": 0.65
+    },
+    {
+      "word": "on",
+      "start": 79.804,
+      "end": 79.904,
+      "score": 0.77
+    },
+    {
+      "word": "money.",
+      "start": 80.104,
+      "end": 80.405,
+      "score": 0.7
+    },
+    {
+      "word": "And",
+      "start": 80.885,
+      "end": 80.985,
+      "score": 0.946
+    },
+    {
+      "word": "in",
+      "start": 81.025,
+      "end": 81.085,
+      "score": 0.752
+    },
+    {
+      "word": "some",
+      "start": 81.165,
+      "end": 81.345,
+      "score": 0.78
+    },
+    {
+      "word": "places,",
+      "start": 81.385,
+      "end": 81.866,
+      "score": 0.723
+    },
+    {
+      "word": "big",
+      "start": 82.146,
+      "end": 82.346,
+      "score": 0.984
+    },
+    {
+      "word": "lottery",
+      "start": 82.406,
+      "end": 82.746,
+      "score": 0.891
+    },
+    {
+      "word": "winners",
+      "start": 82.786,
+      "end": 83.127,
+      "score": 0.873
+    },
+    {
+      "word": "have",
+      "start": 83.247,
+      "end": 83.447,
+      "score": 0.992
+    },
+    {
+      "word": "to",
+      "start": 83.487,
+      "end": 83.547,
+      "score": 0.989
+    },
+    {
+      "word": "go",
+      "start": 83.587,
+      "end": 83.727,
+      "score": 0.858
+    },
+    {
+      "word": "public.",
+      "start": 83.827,
+      "end": 84.268,
+      "score": 0.912
+    },
+    {
+      "word": "Suddenly,",
+      "start": 84.808,
+      "end": 85.268,
+      "score": 0.9
+    },
+    {
+      "word": "everyone",
+      "start": 85.609,
+      "end": 86.049,
+      "score": 0.838
+    },
+    {
+      "word": "knows",
+      "start": 86.089,
+      "end": 86.309,
+      "score": 0.713
+    },
+    {
+      "word": "your",
+      "start": 86.349,
+      "end": 86.489,
+      "score": 0.916
+    },
+    {
+      "word": "name.",
+      "start": 86.529,
+      "end": 86.81,
+      "score": 0.75
+    },
+    {
+      "word": "Old",
+      "start": 87.29,
+      "end": 87.43,
+      "score": 0.885
+    },
+    {
+      "word": "friends",
+      "start": 87.53,
+      "end": 87.85,
+      "score": 0.74
+    },
+    {
+      "word": "call.",
+      "start": 87.91,
+      "end": 88.231,
+      "score": 0.912
+    },
+    {
+      "word": "Strangers",
+      "start": 88.531,
+      "end": 89.051,
+      "score": 0.72
+    },
+    {
+      "word": "ask",
+      "start": 89.131,
+      "end": 89.311,
+      "score": 0.817
+    },
+    {
+      "word": "for",
+      "start": 89.331,
+      "end": 89.452,
+      "score": 0.786
+    },
+    {
+      "word": "help.",
+      "start": 89.492,
+      "end": 89.752,
+      "score": 0.864
+    },
+    {
+      "word": "Your",
+      "start": 90.172,
+      "end": 90.312,
+      "score": 0.931
+    },
+    {
+      "word": "quiet",
+      "start": 90.412,
+      "end": 90.772,
+      "score": 0.749
+    },
+    {
+      "word": "life",
+      "start": 90.812,
+      "end": 91.072,
+      "score": 0.887
+    },
+    {
+      "word": "is",
+      "start": 91.372,
+      "end": 91.452,
+      "score": 0.668
+    },
+    {
+      "word": "over,",
+      "start": 91.713,
+      "end": 91.973,
+      "score": 0.765
+    },
+    {
+      "word": "and",
+      "start": 92.473,
+      "end": 92.573,
+      "score": 0.835
+    },
+    {
+      "word": "the",
+      "start": 92.613,
+      "end": 92.693,
+      "score": 0.835
+    },
+    {
+      "word": "button",
+      "start": 92.733,
+      "end": 93.073,
+      "score": 0.819
+    },
+    {
+      "word": "is",
+      "start": 93.313,
+      "end": 93.413,
+      "score": 0.668
+    },
+    {
+      "word": "dark.",
+      "start": 93.493,
+      "end": 93.853,
+      "score": 0.82
+    },
+    {
+      "word": "If",
+      "start": 94.353,
+      "end": 94.413,
+      "score": 0.971
+    },
+    {
+      "word": "something",
+      "start": 94.473,
+      "end": 94.773,
+      "score": 0.867
+    },
+    {
+      "word": "terrible",
+      "start": 94.853,
+      "end": 95.314,
+      "score": 0.849
+    },
+    {
+      "word": "happens",
+      "start": 95.354,
+      "end": 95.714,
+      "score": 0.857
+    },
+    {
+      "word": "next",
+      "start": 95.774,
+      "end": 95.974,
+      "score": 0.815
+    },
+    {
+      "word": "year,",
+      "start": 96.014,
+      "end": 96.254,
+      "score": 0.674
+    },
+    {
+      "word": "you",
+      "start": 96.574,
+      "end": 96.714,
+      "score": 0.833
+    },
+    {
+      "word": "can't",
+      "start": 96.774,
+      "end": 97.094,
+      "score": 0.729
+    },
+    {
+      "word": "undo",
+      "start": 97.194,
+      "end": 97.494,
+      "score": 0.876
+    },
+    {
+      "word": "it.",
+      "start": 97.554,
+      "end": 97.634,
+      "score": 0.835
+    },
+    {
+      "word": "So",
+      "start": 98.315,
+      "end": 98.555,
+      "score": 0.901
+    },
+    {
+      "word": "maybe",
+      "start": 98.875,
+      "end": 99.135,
+      "score": 0.836
+    },
+    {
+      "word": "you",
+      "start": 99.175,
+      "end": 99.315,
+      "score": 0.879
+    },
+    {
+      "word": "don't",
+      "start": 99.395,
+      "end": 99.635,
+      "score": 0.739
+    },
+    {
+      "word": "spend",
+      "start": 99.695,
+      "end": 99.935,
+      "score": 0.911
+    },
+    {
+      "word": "it",
+      "start": 99.975,
+      "end": 100.035,
+      "score": 0.75
+    },
+    {
+      "word": "on",
+      "start": 100.115,
+      "end": 100.175,
+      "score": 0.998
+    },
+    {
+      "word": "money.",
+      "start": 100.235,
+      "end": 100.475,
+      "score": 0.783
+    },
+    {
+      "word": "Maybe",
+      "start": 101.015,
+      "end": 101.315,
+      "score": 0.881
+    },
+    {
+      "word": "you",
+      "start": 101.376,
+      "end": 101.516,
+      "score": 0.947
+    },
+    {
+      "word": "save",
+      "start": 101.576,
+      "end": 101.796,
+      "score": 0.821
+    },
+    {
+      "word": "it",
+      "start": 101.816,
+      "end": 101.876,
+      "score": 0.745
+    },
+    {
+      "word": "for",
+      "start": 101.916,
+      "end": 102.056,
+      "score": 0.861
+    },
+    {
+      "word": "an",
+      "start": 102.096,
+      "end": 102.136,
+      "score": 0.999
+    },
+    {
+      "word": "emergency.",
+      "start": 102.196,
+      "end": 102.796,
+      "score": 0.844
+    },
+    {
+      "word": "A",
+      "start": 103.296,
+      "end": 103.336,
+      "score": 0.609
+    },
+    {
+      "word": "car",
+      "start": 103.396,
+      "end": 103.616,
+      "score": 0.835
+    },
+    {
+      "word": "crash.",
+      "start": 103.676,
+      "end": 104.036,
+      "score": 0.892
+    },
+    {
+      "word": "A",
+      "start": 104.376,
+      "end": 104.416,
+      "score": 0.999
+    },
+    {
+      "word": "fall.",
+      "start": 104.516,
+      "end": 104.877,
+      "score": 0.912
+    },
+    {
+      "word": "A",
+      "start": 105.297,
+      "end": 105.337,
+      "score": 0.981
+    },
+    {
+      "word": "terrible",
+      "start": 105.437,
+      "end": 105.897,
+      "score": 0.844
+    },
+    {
+      "word": "phone",
+      "start": 105.957,
+      "end": 106.217,
+      "score": 0.727
+    },
+    {
+      "word": "call.",
+      "start": 106.257,
+      "end": 106.537,
+      "score": 0.938
+    },
+    {
+      "word": "The",
+      "start": 106.937,
+      "end": 107.037,
+      "score": 0.94
+    },
+    {
+      "word": "day",
+      "start": 107.097,
+      "end": 107.317,
+      "score": 0.713
+    },
+    {
+      "word": "someone",
+      "start": 107.437,
+      "end": 107.737,
+      "score": 0.913
+    },
+    {
+      "word": "you",
+      "start": 107.757,
+      "end": 107.918,
+      "score": 0.743
+    },
+    {
+      "word": "love",
+      "start": 107.978,
+      "end": 108.258,
+      "score": 0.813
+    },
+    {
+      "word": "gets",
+      "start": 108.338,
+      "end": 108.558,
+      "score": 0.759
+    },
+    {
+      "word": "hurt.",
+      "start": 108.618,
+      "end": 108.918,
+      "score": 0.85
+    },
+    {
+      "word": "That's",
+      "start": 109.438,
+      "end": 109.698,
+      "score": 0.779
+    },
+    {
+      "word": "the",
+      "start": 109.738,
+      "end": 109.818,
+      "score": 1.0
+    },
+    {
+      "word": "kind",
+      "start": 109.858,
+      "end": 110.078,
+      "score": 0.673
+    },
+    {
+      "word": "of",
+      "start": 110.118,
+      "end": 110.178,
+      "score": 0.75
+    },
+    {
+      "word": "day",
+      "start": 110.218,
+      "end": 110.398,
+      "score": 0.976
+    },
+    {
+      "word": "you",
+      "start": 110.458,
+      "end": 110.558,
+      "score": 0.707
+    },
+    {
+      "word": "would",
+      "start": 110.598,
+      "end": 110.738,
+      "score": 0.894
+    },
+    {
+      "word": "give",
+      "start": 110.758,
+      "end": 110.918,
+      "score": 0.814
+    },
+    {
+      "word": "anything",
+      "start": 111.199,
+      "end": 111.579,
+      "score": 0.875
+    },
+    {
+      "word": "to",
+      "start": 111.639,
+      "end": 111.719,
+      "score": 0.827
+    },
+    {
+      "word": "take",
+      "start": 111.779,
+      "end": 111.959,
+      "score": 0.787
+    },
+    {
+      "word": "back.",
+      "start": 112.019,
+      "end": 112.299,
+      "score": 0.951
+    },
+    {
+      "word": "So",
+      "start": 112.899,
+      "end": 113.119,
+      "score": 0.902
+    },
+    {
+      "word": "you",
+      "start": 113.4,
+      "end": 113.54,
+      "score": 0.75
+    },
+    {
+      "word": "decide",
+      "start": 113.58,
+      "end": 113.94,
+      "score": 0.921
+    },
+    {
+      "word": "to",
+      "start": 113.98,
+      "end": 114.06,
+      "score": 0.998
+    },
+    {
+      "word": "wait.",
+      "start": 114.12,
+      "end": 114.38,
+      "score": 0.913
+    },
+    {
+      "word": "And",
+      "start": 114.981,
+      "end": 115.061,
+      "score": 0.834
+    },
+    {
+      "word": "this",
+      "start": 115.161,
+      "end": 115.481,
+      "score": 0.742
+    },
+    {
+      "word": "is",
+      "start": 115.661,
+      "end": 115.741,
+      "score": 0.501
+    },
+    {
+      "word": "where",
+      "start": 115.781,
+      "end": 115.942,
+      "score": 0.849
+    },
+    {
+      "word": "the",
+      "start": 115.982,
+      "end": 116.062,
+      "score": 0.836
+    },
+    {
+      "word": "rewind",
+      "start": 116.122,
+      "end": 116.602,
+      "score": 0.855
+    },
+    {
+      "word": "starts",
+      "start": 116.682,
+      "end": 117.002,
+      "score": 0.848
+    },
+    {
+      "word": "to",
+      "start": 117.063,
+      "end": 117.163,
+      "score": 0.988
+    },
+    {
+      "word": "change",
+      "start": 117.243,
+      "end": 117.603,
+      "score": 0.835
+    },
+    {
+      "word": "you.",
+      "start": 117.643,
+      "end": 117.803,
+      "score": 0.876
+    },
+    {
+      "word": "Every",
+      "start": 118.384,
+      "end": 118.644,
+      "score": 0.736
+    },
+    {
+      "word": "bad",
+      "start": 118.724,
+      "end": 119.004,
+      "score": 0.804
+    },
+    {
+      "word": "day",
+      "start": 119.084,
+      "end": 119.384,
+      "score": 0.757
+    },
+    {
+      "word": "you",
+      "start": 119.625,
+      "end": 119.785,
+      "score": 0.867
+    },
+    {
+      "word": "look",
+      "start": 119.825,
+      "end": 119.985,
+      "score": 0.92
+    },
+    {
+      "word": "at",
+      "start": 120.005,
+      "end": 120.065,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 120.105,
+      "end": 120.185,
+      "score": 0.833
+    },
+    {
+      "word": "button.",
+      "start": 120.225,
+      "end": 120.505,
+      "score": 0.927
+    },
+    {
+      "word": "Did",
+      "start": 120.966,
+      "end": 121.106,
+      "score": 0.667
+    },
+    {
+      "word": "I",
+      "start": 121.166,
+      "end": 121.226,
+      "score": 0.604
+    },
+    {
+      "word": "fail",
+      "start": 121.346,
+      "end": 121.626,
+      "score": 0.697
+    },
+    {
+      "word": "that",
+      "start": 121.666,
+      "end": 121.826,
+      "score": 0.797
+    },
+    {
+      "word": "test",
+      "start": 121.907,
+      "end": 122.187,
+      "score": 0.857
+    },
+    {
+      "word": "badly",
+      "start": 122.267,
+      "end": 122.627,
+      "score": 0.906
+    },
+    {
+      "word": "enough?",
+      "start": 122.667,
+      "end": 122.927,
+      "score": 0.832
+    },
+    {
+      "word": "Was",
+      "start": 123.428,
+      "end": 123.548,
+      "score": 0.858
+    },
+    {
+      "word": "that",
+      "start": 123.588,
+      "end": 123.748,
+      "score": 0.835
+    },
+    {
+      "word": "argument",
+      "start": 123.948,
+      "end": 124.328,
+      "score": 0.959
+    },
+    {
+      "word": "bad",
+      "start": 124.389,
+      "end": 124.609,
+      "score": 0.779
+    },
+    {
+      "word": "enough?",
+      "start": 124.649,
+      "end": 124.889,
+      "score": 0.877
+    },
+    {
+      "word": "Is",
+      "start": 125.469,
+      "end": 125.549,
+      "score": 0.714
+    },
+    {
+      "word": "this",
+      "start": 125.65,
+      "end": 125.85,
+      "score": 0.912
+    },
+    {
+      "word": "the",
+      "start": 125.93,
+      "end": 126.03,
+      "score": 0.834
+    },
+    {
+      "word": "day?",
+      "start": 126.05,
+      "end": 126.31,
+      "score": 0.722
+    },
+    {
+      "word": "Or",
+      "start": 126.851,
+      "end": 126.951,
+      "score": 0.444
+    },
+    {
+      "word": "should",
+      "start": 127.151,
+      "end": 127.351,
+      "score": 0.741
+    },
+    {
+      "word": "I",
+      "start": 127.391,
+      "end": 127.431,
+      "score": 0.803
+    },
+    {
+      "word": "keep",
+      "start": 127.491,
+      "end": 127.691,
+      "score": 0.912
+    },
+    {
+      "word": "waiting",
+      "start": 127.771,
+      "end": 128.072,
+      "score": 0.946
+    },
+    {
+      "word": "for",
+      "start": 128.132,
+      "end": 128.232,
+      "score": 0.997
+    },
+    {
+      "word": "something",
+      "start": 128.272,
+      "end": 128.592,
+      "score": 0.851
+    },
+    {
+      "word": "worse?",
+      "start": 128.652,
+      "end": 129.012,
+      "score": 0.803
+    },
+    {
+      "word": "Gamers",
+      "start": 129.673,
+      "end": 130.093,
+      "score": 0.801
+    },
+    {
+      "word": "know",
+      "start": 130.153,
+      "end": 130.313,
+      "score": 0.807
+    },
+    {
+      "word": "this",
+      "start": 130.333,
+      "end": 130.494,
+      "score": 0.71
+    },
+    {
+      "word": "feeling.",
+      "start": 130.534,
+      "end": 130.874,
+      "score": 0.851
+    },
+    {
+      "word": "You",
+      "start": 131.294,
+      "end": 131.434,
+      "score": 0.869
+    },
+    {
+      "word": "find",
+      "start": 131.474,
+      "end": 131.735,
+      "score": 0.86
+    },
+    {
+      "word": "the",
+      "start": 131.755,
+      "end": 131.855,
+      "score": 0.831
+    },
+    {
+      "word": "most",
+      "start": 131.895,
+      "end": 132.055,
+      "score": 0.91
+    },
+    {
+      "word": "powerful",
+      "start": 132.195,
+      "end": 132.735,
+      "score": 0.888
+    },
+    {
+      "word": "potion",
+      "start": 132.795,
+      "end": 133.136,
+      "score": 0.952
+    },
+    {
+      "word": "in",
+      "start": 133.176,
+      "end": 133.236,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 133.276,
+      "end": 133.356,
+      "score": 0.833
+    },
+    {
+      "word": "game",
+      "start": 133.376,
+      "end": 133.676,
+      "score": 0.698
+    },
+    {
+      "word": "and",
+      "start": 133.876,
+      "end": 133.956,
+      "score": 0.897
+    },
+    {
+      "word": "you",
+      "start": 133.996,
+      "end": 134.137,
+      "score": 0.871
+    },
+    {
+      "word": "save",
+      "start": 134.237,
+      "end": 134.497,
+      "score": 0.828
+    },
+    {
+      "word": "it",
+      "start": 134.517,
+      "end": 134.597,
+      "score": 0.736
+    },
+    {
+      "word": "for",
+      "start": 134.637,
+      "end": 134.737,
+      "score": 1.0
+    },
+    {
+      "word": "the",
+      "start": 134.777,
+      "end": 134.857,
+      "score": 0.832
+    },
+    {
+      "word": "final",
+      "start": 134.997,
+      "end": 135.318,
+      "score": 0.885
+    },
+    {
+      "word": "boss.",
+      "start": 135.398,
+      "end": 135.738,
+      "score": 0.961
+    },
+    {
+      "word": "Then",
+      "start": 136.238,
+      "end": 136.478,
+      "score": 0.772
+    },
+    {
+      "word": "you",
+      "start": 136.619,
+      "end": 136.779,
+      "score": 0.753
+    },
+    {
+      "word": "reach",
+      "start": 136.839,
+      "end": 137.059,
+      "score": 0.778
+    },
+    {
+      "word": "the",
+      "start": 137.079,
+      "end": 137.179,
+      "score": 0.731
+    },
+    {
+      "word": "end",
+      "start": 137.279,
+      "end": 137.479,
+      "score": 0.742
+    },
+    {
+      "word": "and",
+      "start": 138.08,
+      "end": 138.18,
+      "score": 0.747
+    },
+    {
+      "word": "realize",
+      "start": 138.26,
+      "end": 138.8,
+      "score": 0.82
+    },
+    {
+      "word": "you",
+      "start": 139.001,
+      "end": 139.161,
+      "score": 0.925
+    },
+    {
+      "word": "never",
+      "start": 139.281,
+      "end": 139.521,
+      "score": 0.865
+    },
+    {
+      "word": "used",
+      "start": 139.701,
+      "end": 139.881,
+      "score": 0.822
+    },
+    {
+      "word": "it",
+      "start": 139.921,
+      "end": 140.001,
+      "score": 0.663
+    },
+    {
+      "word": "at",
+      "start": 140.041,
+      "end": 140.081,
+      "score": 0.999
+    },
+    {
+      "word": "all.",
+      "start": 140.222,
+      "end": 140.342,
+      "score": 1.0
+    },
+    {
+      "word": "There's",
+      "start": 140.882,
+      "end": 141.122,
+      "score": 0.873
+    },
+    {
+      "word": "real",
+      "start": 141.222,
+      "end": 141.482,
+      "score": 0.77
+    },
+    {
+      "word": "science",
+      "start": 141.602,
+      "end": 141.982,
+      "score": 0.844
+    },
+    {
+      "word": "behind",
+      "start": 142.042,
+      "end": 142.342,
+      "score": 0.918
+    },
+    {
+      "word": "this.",
+      "start": 142.403,
+      "end": 142.623,
+      "score": 0.858
+    },
+    {
+      "word": "In",
+      "start": 143.143,
+      "end": 143.203,
+      "score": 0.752
+    },
+    {
+      "word": "the",
+      "start": 143.223,
+      "end": 143.303,
+      "score": 0.834
+    },
+    {
+      "word": "1990s,",
+      "start": 143.403,
+      "end": 144.243,
+      "score": 0.607
+    },
+    {
+      "word": "two",
+      "start": 144.483,
+      "end": 144.663,
+      "score": 0.943
+    },
+    {
+      "word": "psychologists,",
+      "start": 144.723,
+      "end": 145.523,
+      "score": 0.817
+    },
+    {
+      "word": "Thomas",
+      "start": 145.784,
+      "end": 146.104,
+      "score": 0.808
+    },
+    {
+      "word": "Gilovich",
+      "start": 146.144,
+      "end": 146.644,
+      "score": 0.802
+    },
+    {
+      "word": "and",
+      "start": 146.744,
+      "end": 146.844,
+      "score": 0.685
+    },
+    {
+      "word": "Victoria",
+      "start": 146.884,
+      "end": 147.404,
+      "score": 0.842
+    },
+    {
+      "word": "Medvek,",
+      "start": 147.444,
+      "end": 147.904,
+      "score": 0.933
+    },
+    {
+      "word": "studied",
+      "start": 148.124,
+      "end": 148.484,
+      "score": 0.84
+    },
+    {
+      "word": "what",
+      "start": 148.524,
+      "end": 148.684,
+      "score": 0.508
+    },
+    {
+      "word": "people",
+      "start": 148.765,
+      "end": 149.065,
+      "score": 0.752
+    },
+    {
+      "word": "regret",
+      "start": 149.145,
+      "end": 149.505,
+      "score": 0.738
+    },
+    {
+      "word": "most.",
+      "start": 149.605,
+      "end": 149.945,
+      "score": 0.862
+    },
+    {
+      "word": "In",
+      "start": 150.425,
+      "end": 150.485,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 150.505,
+      "end": 150.585,
+      "score": 0.832
+    },
+    {
+      "word": "short",
+      "start": 150.645,
+      "end": 150.885,
+      "score": 0.869
+    },
+    {
+      "word": "term,",
+      "start": 150.925,
+      "end": 151.245,
+      "score": 0.885
+    },
+    {
+      "word": "people",
+      "start": 151.465,
+      "end": 151.765,
+      "score": 0.786
+    },
+    {
+      "word": "regret",
+      "start": 151.825,
+      "end": 152.166,
+      "score": 0.666
+    },
+    {
+      "word": "the",
+      "start": 152.226,
+      "end": 152.306,
+      "score": 0.856
+    },
+    {
+      "word": "things",
+      "start": 152.366,
+      "end": 152.606,
+      "score": 0.787
+    },
+    {
+      "word": "they",
+      "start": 152.666,
+      "end": 152.826,
+      "score": 0.865
+    },
+    {
+      "word": "did.",
+      "start": 152.886,
+      "end": 153.166,
+      "score": 0.838
+    },
+    {
+      "word": "But",
+      "start": 153.606,
+      "end": 153.706,
+      "score": 0.838
+    },
+    {
+      "word": "looking",
+      "start": 153.766,
+      "end": 154.046,
+      "score": 0.836
+    },
+    {
+      "word": "back",
+      "start": 154.106,
+      "end": 154.306,
+      "score": 0.921
+    },
+    {
+      "word": "over",
+      "start": 154.426,
+      "end": 154.626,
+      "score": 0.83
+    },
+    {
+      "word": "a",
+      "start": 154.686,
+      "end": 154.726,
+      "score": 0.5
+    },
+    {
+      "word": "whole",
+      "start": 154.866,
+      "end": 155.107,
+      "score": 0.724
+    },
+    {
+      "word": "lifetime,",
+      "start": 155.207,
+      "end": 155.807,
+      "score": 0.88
+    },
+    {
+      "word": "people",
+      "start": 156.107,
+      "end": 156.387,
+      "score": 0.818
+    },
+    {
+      "word": "regret",
+      "start": 156.467,
+      "end": 156.767,
+      "score": 0.706
+    },
+    {
+      "word": "the",
+      "start": 156.807,
+      "end": 156.907,
+      "score": 0.668
+    },
+    {
+      "word": "things",
+      "start": 156.947,
+      "end": 157.187,
+      "score": 0.672
+    },
+    {
+      "word": "they",
+      "start": 157.247,
+      "end": 157.387,
+      "score": 0.893
+    },
+    {
+      "word": "didn't",
+      "start": 157.527,
+      "end": 157.807,
+      "score": 0.692
+    },
+    {
+      "word": "do",
+      "start": 157.867,
+      "end": 158.067,
+      "score": 0.806
+    },
+    {
+      "word": "much",
+      "start": 158.208,
+      "end": 158.408,
+      "score": 0.866
+    },
+    {
+      "word": "more.",
+      "start": 158.508,
+      "end": 158.788,
+      "score": 0.798
+    },
+    {
+      "word": "So",
+      "start": 159.308,
+      "end": 159.508,
+      "score": 0.792
+    },
+    {
+      "word": "you",
+      "start": 159.668,
+      "end": 159.788,
+      "score": 0.785
+    },
+    {
+      "word": "could",
+      "start": 159.808,
+      "end": 159.968,
+      "score": 0.805
+    },
+    {
+      "word": "easily",
+      "start": 160.188,
+      "end": 160.548,
+      "score": 0.711
+    },
+    {
+      "word": "die",
+      "start": 160.688,
+      "end": 161.008,
+      "score": 0.808
+    },
+    {
+      "word": "with",
+      "start": 161.088,
+      "end": 161.228,
+      "score": 0.797
+    },
+    {
+      "word": "an",
+      "start": 161.268,
+      "end": 161.329,
+      "score": 0.748
+    },
+    {
+      "word": "unused",
+      "start": 161.469,
+      "end": 161.909,
+      "score": 0.75
+    },
+    {
+      "word": "rewind.",
+      "start": 161.969,
+      "end": 162.469,
+      "score": 0.91
+    },
+    {
+      "word": "A",
+      "start": 162.889,
+      "end": 162.929,
+      "score": 0.804
+    },
+    {
+      "word": "superpower",
+      "start": 163.029,
+      "end": 163.689,
+      "score": 0.836
+    },
+    {
+      "word": "you",
+      "start": 163.769,
+      "end": 163.889,
+      "score": 0.744
+    },
+    {
+      "word": "were",
+      "start": 163.909,
+      "end": 164.049,
+      "score": 0.707
+    },
+    {
+      "word": "too",
+      "start": 164.169,
+      "end": 164.409,
+      "score": 0.924
+    },
+    {
+      "word": "scared",
+      "start": 164.53,
+      "end": 164.89,
+      "score": 0.798
+    },
+    {
+      "word": "to",
+      "start": 164.93,
+      "end": 165.03,
+      "score": 0.786
+    },
+    {
+      "word": "spend.",
+      "start": 165.09,
+      "end": 165.43,
+      "score": 0.929
+    },
+    {
+      "word": "But",
+      "start": 166.09,
+      "end": 166.25,
+      "score": 0.918
+    },
+    {
+      "word": "let's",
+      "start": 166.49,
+      "end": 166.71,
+      "score": 0.792
+    },
+    {
+      "word": "say",
+      "start": 166.77,
+      "end": 166.951,
+      "score": 0.781
+    },
+    {
+      "word": "one",
+      "start": 167.131,
+      "end": 167.251,
+      "score": 0.69
+    },
+    {
+      "word": "day",
+      "start": 167.291,
+      "end": 167.531,
+      "score": 0.635
+    },
+    {
+      "word": "it",
+      "start": 167.731,
+      "end": 167.811,
+      "score": 0.822
+    },
+    {
+      "word": "finally",
+      "start": 167.971,
+      "end": 168.392,
+      "score": 0.803
+    },
+    {
+      "word": "happens.",
+      "start": 168.432,
+      "end": 168.872,
+      "score": 0.909
+    },
+    {
+      "word": "Something",
+      "start": 169.372,
+      "end": 169.712,
+      "score": 0.85
+    },
+    {
+      "word": "goes",
+      "start": 169.772,
+      "end": 169.993,
+      "score": 0.717
+    },
+    {
+      "word": "horribly",
+      "start": 170.193,
+      "end": 170.673,
+      "score": 0.852
+    },
+    {
+      "word": "wrong",
+      "start": 170.733,
+      "end": 171.033,
+      "score": 0.624
+    },
+    {
+      "word": "and",
+      "start": 171.394,
+      "end": 171.494,
+      "score": 0.821
+    },
+    {
+      "word": "you",
+      "start": 171.514,
+      "end": 171.654,
+      "score": 0.936
+    },
+    {
+      "word": "press",
+      "start": 171.714,
+      "end": 172.014,
+      "score": 0.823
+    },
+    {
+      "word": "the",
+      "start": 172.034,
+      "end": 172.114,
+      "score": 0.902
+    },
+    {
+      "word": "button.",
+      "start": 172.154,
+      "end": 172.434,
+      "score": 0.852
+    },
+    {
+      "word": "You",
+      "start": 172.875,
+      "end": 173.015,
+      "score": 0.906
+    },
+    {
+      "word": "wake",
+      "start": 173.055,
+      "end": 173.255,
+      "score": 0.817
+    },
+    {
+      "word": "up",
+      "start": 173.295,
+      "end": 173.375,
+      "score": 0.91
+    },
+    {
+      "word": "that",
+      "start": 173.415,
+      "end": 173.575,
+      "score": 0.664
+    },
+    {
+      "word": "morning",
+      "start": 173.635,
+      "end": 173.955,
+      "score": 0.67
+    },
+    {
+      "word": "and",
+      "start": 174.275,
+      "end": 174.375,
+      "score": 0.966
+    },
+    {
+      "word": "it",
+      "start": 174.416,
+      "end": 174.496,
+      "score": 0.68
+    },
+    {
+      "word": "works.",
+      "start": 174.616,
+      "end": 175.036,
+      "score": 0.762
+    },
+    {
+      "word": "You",
+      "start": 175.416,
+      "end": 175.596,
+      "score": 0.763
+    },
+    {
+      "word": "stop",
+      "start": 175.656,
+      "end": 175.997,
+      "score": 0.928
+    },
+    {
+      "word": "it.",
+      "start": 176.057,
+      "end": 176.137,
+      "score": 0.853
+    },
+    {
+      "word": "Everyone",
+      "start": 176.797,
+      "end": 177.177,
+      "score": 0.849
+    },
+    {
+      "word": "is",
+      "start": 177.217,
+      "end": 177.297,
+      "score": 0.546
+    },
+    {
+      "word": "safe.",
+      "start": 177.377,
+      "end": 177.658,
+      "score": 0.85
+    },
+    {
+      "word": "But",
+      "start": 178.318,
+      "end": 178.438,
+      "score": 0.843
+    },
+    {
+      "word": "here's",
+      "start": 178.518,
+      "end": 178.818,
+      "score": 0.659
+    },
+    {
+      "word": "the",
+      "start": 178.858,
+      "end": 178.979,
+      "score": 0.882
+    },
+    {
+      "word": "strange",
+      "start": 179.039,
+      "end": 179.479,
+      "score": 0.825
+    },
+    {
+      "word": "part",
+      "start": 179.559,
+      "end": 179.859,
+      "score": 0.838
+    },
+    {
+      "word": "nobody",
+      "start": 179.999,
+      "end": 180.439,
+      "score": 0.898
+    },
+    {
+      "word": "tells",
+      "start": 180.5,
+      "end": 180.76,
+      "score": 0.822
+    },
+    {
+      "word": "you",
+      "start": 180.78,
+      "end": 180.9,
+      "score": 0.883
+    },
+    {
+      "word": "about.",
+      "start": 180.96,
+      "end": 181.28,
+      "score": 0.86
+    },
+    {
+      "word": "The",
+      "start": 182.021,
+      "end": 182.121,
+      "score": 0.872
+    },
+    {
+      "word": "first",
+      "start": 182.241,
+      "end": 182.541,
+      "score": 0.759
+    },
+    {
+      "word": "version",
+      "start": 182.601,
+      "end": 182.941,
+      "score": 0.854
+    },
+    {
+      "word": "of",
+      "start": 182.981,
+      "end": 183.061,
+      "score": 0.82
+    },
+    {
+      "word": "that",
+      "start": 183.101,
+      "end": 183.281,
+      "score": 0.801
+    },
+    {
+      "word": "day",
+      "start": 183.341,
+      "end": 183.582,
+      "score": 0.751
+    },
+    {
+      "word": "still",
+      "start": 183.982,
+      "end": 184.282,
+      "score": 0.855
+    },
+    {
+      "word": "happened.",
+      "start": 184.342,
+      "end": 184.822,
+      "score": 0.862
+    },
+    {
+      "word": "To",
+      "start": 185.463,
+      "end": 185.583,
+      "score": 0.852
+    },
+    {
+      "word": "you.",
+      "start": 185.663,
+      "end": 185.923,
+      "score": 0.9
+    },
+    {
+      "word": "You",
+      "start": 186.564,
+      "end": 186.744,
+      "score": 0.709
+    },
+    {
+      "word": "remember",
+      "start": 186.784,
+      "end": 187.184,
+      "score": 0.852
+    },
+    {
+      "word": "it",
+      "start": 187.224,
+      "end": 187.304,
+      "score": 0.626
+    },
+    {
+      "word": "perfectly.",
+      "start": 187.484,
+      "end": 188.125,
+      "score": 0.9
+    },
+    {
+      "word": "The",
+      "start": 188.745,
+      "end": 188.845,
+      "score": 0.99
+    },
+    {
+      "word": "fear,",
+      "start": 188.985,
+      "end": 189.325,
+      "score": 0.815
+    },
+    {
+      "word": "the",
+      "start": 189.846,
+      "end": 189.946,
+      "score": 0.862
+    },
+    {
+      "word": "phone",
+      "start": 190.026,
+      "end": 190.306,
+      "score": 0.961
+    },
+    {
+      "word": "call,",
+      "start": 190.366,
+      "end": 190.726,
+      "score": 0.917
+    },
+    {
+      "word": "what",
+      "start": 191.307,
+      "end": 191.427,
+      "score": 0.764
+    },
+    {
+      "word": "people",
+      "start": 191.487,
+      "end": 191.767,
+      "score": 0.697
+    },
+    {
+      "word": "said",
+      "start": 191.867,
+      "end": 192.207,
+      "score": 0.852
+    },
+    {
+      "word": "and",
+      "start": 192.327,
+      "end": 192.447,
+      "score": 0.675
+    },
+    {
+      "word": "did.",
+      "start": 192.507,
+      "end": 192.728,
+      "score": 0.914
+    },
+    {
+      "word": "but",
+      "start": 193.557,
+      "end": 193.697,
+      "score": 0.84
+    },
+    {
+      "word": "nobody",
+      "start": 193.837,
+      "end": 194.217,
+      "score": 0.868
+    },
+    {
+      "word": "else",
+      "start": 194.357,
+      "end": 194.557,
+      "score": 0.668
+    },
+    {
+      "word": "does.",
+      "start": 194.617,
+      "end": 194.917,
+      "score": 0.801
+    },
+    {
+      "word": "You'll",
+      "start": 195.578,
+      "end": 195.818,
+      "score": 0.804
+    },
+    {
+      "word": "carry",
+      "start": 195.858,
+      "end": 196.198,
+      "score": 0.943
+    },
+    {
+      "word": "a",
+      "start": 196.258,
+      "end": 196.318,
+      "score": 0.668
+    },
+    {
+      "word": "day",
+      "start": 196.358,
+      "end": 196.638,
+      "score": 0.788
+    },
+    {
+      "word": "that,",
+      "start": 196.718,
+      "end": 196.938,
+      "score": 0.914
+    },
+    {
+      "word": "for",
+      "start": 197.158,
+      "end": 197.298,
+      "score": 0.893
+    },
+    {
+      "word": "everyone",
+      "start": 197.418,
+      "end": 197.778,
+      "score": 0.918
+    },
+    {
+      "word": "else,",
+      "start": 197.858,
+      "end": 198.078,
+      "score": 0.792
+    },
+    {
+      "word": "never",
+      "start": 198.659,
+      "end": 198.919,
+      "score": 0.873
+    },
+    {
+      "word": "existed.",
+      "start": 198.999,
+      "end": 199.559,
+      "score": 0.93
+    },
+    {
+      "word": "And",
+      "start": 200.079,
+      "end": 200.179,
+      "score": 0.811
+    },
+    {
+      "word": "it's",
+      "start": 200.219,
+      "end": 200.339,
+      "score": 0.853
+    },
+    {
+      "word": "not",
+      "start": 200.399,
+      "end": 200.579,
+      "score": 0.908
+    },
+    {
+      "word": "just",
+      "start": 200.619,
+      "end": 200.819,
+      "score": 0.716
+    },
+    {
+      "word": "the",
+      "start": 200.859,
+      "end": 200.939,
+      "score": 0.833
+    },
+    {
+      "word": "bad",
+      "start": 200.999,
+      "end": 201.24,
+      "score": 0.853
+    },
+    {
+      "word": "parts.",
+      "start": 201.3,
+      "end": 201.66,
+      "score": 0.864
+    },
+    {
+      "word": "Maybe",
+      "start": 202.28,
+      "end": 202.5,
+      "score": 0.983
+    },
+    {
+      "word": "that",
+      "start": 202.54,
+      "end": 202.7,
+      "score": 0.832
+    },
+    {
+      "word": "morning,",
+      "start": 202.76,
+      "end": 203.14,
+      "score": 0.694
+    },
+    {
+      "word": "your",
+      "start": 203.3,
+      "end": 203.46,
+      "score": 0.854
+    },
+    {
+      "word": "friend",
+      "start": 203.54,
+      "end": 203.78,
+      "score": 0.794
+    },
+    {
+      "word": "told",
+      "start": 203.84,
+      "end": 204.04,
+      "score": 0.816
+    },
+    {
+      "word": "you",
+      "start": 204.08,
+      "end": 204.2,
+      "score": 0.886
+    },
+    {
+      "word": "something",
+      "start": 204.24,
+      "end": 204.561,
+      "score": 0.807
+    },
+    {
+      "word": "important.",
+      "start": 204.621,
+      "end": 205.161,
+      "score": 0.95
+    },
+    {
+      "word": "Maybe",
+      "start": 205.681,
+      "end": 205.921,
+      "score": 0.933
+    },
+    {
+      "word": "someone",
+      "start": 205.981,
+      "end": 206.301,
+      "score": 0.824
+    },
+    {
+      "word": "said,",
+      "start": 206.361,
+      "end": 206.601,
+      "score": 0.856
+    },
+    {
+      "word": "I",
+      "start": 206.821,
+      "end": 206.901,
+      "score": 0.765
+    },
+    {
+      "word": "love",
+      "start": 206.961,
+      "end": 207.181,
+      "score": 0.901
+    },
+    {
+      "word": "you",
+      "start": 207.221,
+      "end": 207.342,
+      "score": 0.964
+    },
+    {
+      "word": "for",
+      "start": 207.442,
+      "end": 207.542,
+      "score": 0.845
+    },
+    {
+      "word": "the",
+      "start": 207.582,
+      "end": 207.662,
+      "score": 0.911
+    },
+    {
+      "word": "first",
+      "start": 207.722,
+      "end": 207.962,
+      "score": 0.658
+    },
+    {
+      "word": "time.",
+      "start": 208.022,
+      "end": 208.322,
+      "score": 0.9
+    },
+    {
+      "word": "In",
+      "start": 208.962,
+      "end": 209.022,
+      "score": 0.999
+    },
+    {
+      "word": "the",
+      "start": 209.062,
+      "end": 209.162,
+      "score": 0.676
+    },
+    {
+      "word": "new",
+      "start": 209.222,
+      "end": 209.402,
+      "score": 0.834
+    },
+    {
+      "word": "version",
+      "start": 209.442,
+      "end": 209.782,
+      "score": 0.895
+    },
+    {
+      "word": "of",
+      "start": 209.822,
+      "end": 209.882,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 209.922,
+      "end": 210.002,
+      "score": 0.831
+    },
+    {
+      "word": "day,",
+      "start": 210.042,
+      "end": 210.283,
+      "score": 0.737
+    },
+    {
+      "word": "they",
+      "start": 210.683,
+      "end": 210.823,
+      "score": 0.719
+    },
+    {
+      "word": "might",
+      "start": 210.863,
+      "end": 211.043,
+      "score": 0.809
+    },
+    {
+      "word": "not",
+      "start": 211.083,
+      "end": 211.243,
+      "score": 0.821
+    },
+    {
+      "word": "say",
+      "start": 211.323,
+      "end": 211.503,
+      "score": 0.838
+    },
+    {
+      "word": "it",
+      "start": 211.563,
+      "end": 211.623,
+      "score": 0.728
+    },
+    {
+      "word": "at",
+      "start": 211.663,
+      "end": 211.723,
+      "score": 0.747
+    },
+    {
+      "word": "all.",
+      "start": 211.883,
+      "end": 212.043,
+      "score": 0.788
+    },
+    {
+      "word": "You're",
+      "start": 212.563,
+      "end": 212.804,
+      "score": 0.764
+    },
+    {
+      "word": "the",
+      "start": 212.844,
+      "end": 212.944,
+      "score": 0.669
+    },
+    {
+      "word": "only",
+      "start": 213.184,
+      "end": 213.464,
+      "score": 0.605
+    },
+    {
+      "word": "person",
+      "start": 213.564,
+      "end": 214.004,
+      "score": 0.861
+    },
+    {
+      "word": "who'll",
+      "start": 214.064,
+      "end": 214.304,
+      "score": 0.793
+    },
+    {
+      "word": "ever",
+      "start": 214.524,
+      "end": 214.724,
+      "score": 0.644
+    },
+    {
+      "word": "remember",
+      "start": 214.784,
+      "end": 215.224,
+      "score": 0.754
+    },
+    {
+      "word": "it.",
+      "start": 215.284,
+      "end": 215.364,
+      "score": 0.835
+    },
+    {
+      "word": "So,",
+      "start": 215.925,
+      "end": 216.125,
+      "score": 0.884
+    },
+    {
+      "word": "the",
+      "start": 216.325,
+      "end": 216.445,
+      "score": 0.771
+    },
+    {
+      "word": "rewind",
+      "start": 216.505,
+      "end": 216.985,
+      "score": 0.858
+    },
+    {
+      "word": "doesn't",
+      "start": 217.105,
+      "end": 217.405,
+      "score": 0.752
+    },
+    {
+      "word": "just",
+      "start": 217.445,
+      "end": 217.645,
+      "score": 0.712
+    },
+    {
+      "word": "undo",
+      "start": 217.785,
+      "end": 218.146,
+      "score": 0.811
+    },
+    {
+      "word": "the",
+      "start": 218.206,
+      "end": 218.306,
+      "score": 0.666
+    },
+    {
+      "word": "bad",
+      "start": 218.346,
+      "end": 218.606,
+      "score": 0.895
+    },
+    {
+      "word": "things.",
+      "start": 218.646,
+      "end": 218.986,
+      "score": 0.956
+    },
+    {
+      "word": "It",
+      "start": 219.546,
+      "end": 219.626,
+      "score": 0.504
+    },
+    {
+      "word": "erases",
+      "start": 219.666,
+      "end": 220.106,
+      "score": 0.829
+    },
+    {
+      "word": "everything",
+      "start": 220.366,
+      "end": 220.747,
+      "score": 0.839
+    },
+    {
+      "word": "else",
+      "start": 220.827,
+      "end": 220.987,
+      "score": 0.922
+    },
+    {
+      "word": "that",
+      "start": 221.027,
+      "end": 221.167,
+      "score": 0.79
+    },
+    {
+      "word": "happened",
+      "start": 221.207,
+      "end": 221.527,
+      "score": 0.888
+    },
+    {
+      "word": "too.",
+      "start": 221.567,
+      "end": 221.827,
+      "score": 0.906
+    },
+    {
+      "word": "So,",
+      "start": 222.507,
+      "end": 222.747,
+      "score": 0.941
+    },
+    {
+      "word": "what's",
+      "start": 223.207,
+      "end": 223.428,
+      "score": 0.869
+    },
+    {
+      "word": "the",
+      "start": 223.468,
+      "end": 223.588,
+      "score": 0.855
+    },
+    {
+      "word": "smartest",
+      "start": 223.688,
+      "end": 224.188,
+      "score": 0.881
+    },
+    {
+      "word": "way",
+      "start": 224.268,
+      "end": 224.448,
+      "score": 0.862
+    },
+    {
+      "word": "to",
+      "start": 224.508,
+      "end": 224.608,
+      "score": 0.782
+    },
+    {
+      "word": "use",
+      "start": 224.768,
+      "end": 224.928,
+      "score": 0.667
+    },
+    {
+      "word": "one",
+      "start": 225.128,
+      "end": 225.248,
+      "score": 0.627
+    },
+    {
+      "word": "rewind?",
+      "start": 225.308,
+      "end": 225.808,
+      "score": 0.915
+    },
+    {
+      "word": "Maybe",
+      "start": 226.349,
+      "end": 226.609,
+      "score": 0.934
+    },
+    {
+      "word": "not",
+      "start": 226.649,
+      "end": 226.829,
+      "score": 0.753
+    },
+    {
+      "word": "on",
+      "start": 226.909,
+      "end": 226.989,
+      "score": 0.855
+    },
+    {
+      "word": "money.",
+      "start": 227.049,
+      "end": 227.329,
+      "score": 0.717
+    },
+    {
+      "word": "Maybe",
+      "start": 227.829,
+      "end": 228.069,
+      "score": 0.905
+    },
+    {
+      "word": "not",
+      "start": 228.109,
+      "end": 228.249,
+      "score": 0.925
+    },
+    {
+      "word": "even",
+      "start": 228.309,
+      "end": 228.49,
+      "score": 0.752
+    },
+    {
+      "word": "on",
+      "start": 228.55,
+      "end": 228.65,
+      "score": 0.719
+    },
+    {
+      "word": "an",
+      "start": 228.67,
+      "end": 228.71,
+      "score": 0.99
+    },
+    {
+      "word": "emergency.",
+      "start": 228.77,
+      "end": 229.37,
+      "score": 0.921
+    },
+    {
+      "word": "Some",
+      "start": 229.95,
+      "end": 230.13,
+      "score": 0.751
+    },
+    {
+      "word": "people",
+      "start": 230.17,
+      "end": 230.45,
+      "score": 0.801
+    },
+    {
+      "word": "say",
+      "start": 230.51,
+      "end": 230.771,
+      "score": 0.764
+    },
+    {
+      "word": "the",
+      "start": 230.971,
+      "end": 231.071,
+      "score": 0.846
+    },
+    {
+      "word": "best",
+      "start": 231.191,
+      "end": 231.491,
+      "score": 0.798
+    },
+    {
+      "word": "use",
+      "start": 231.691,
+      "end": 231.871,
+      "score": 0.878
+    },
+    {
+      "word": "is",
+      "start": 232.111,
+      "end": 232.171,
+      "score": 0.909
+    },
+    {
+      "word": "the",
+      "start": 232.231,
+      "end": 232.311,
+      "score": 0.986
+    },
+    {
+      "word": "one",
+      "start": 232.452,
+      "end": 232.572,
+      "score": 0.5
+    },
+    {
+      "word": "nobody",
+      "start": 232.732,
+      "end": 233.172,
+      "score": 0.865
+    },
+    {
+      "word": "expects.",
+      "start": 233.252,
+      "end": 233.752,
+      "score": 0.832
+    },
+    {
+      "word": "Wait",
+      "start": 234.353,
+      "end": 234.573,
+      "score": 0.853
+    },
+    {
+      "word": "for",
+      "start": 234.633,
+      "end": 234.793,
+      "score": 0.9
+    },
+    {
+      "word": "a",
+      "start": 234.853,
+      "end": 234.873,
+      "score": 0.999
+    },
+    {
+      "word": "day",
+      "start": 234.933,
+      "end": 235.153,
+      "score": 0.616
+    },
+    {
+      "word": "that",
+      "start": 235.233,
+      "end": 235.373,
+      "score": 0.876
+    },
+    {
+      "word": "goes",
+      "start": 235.433,
+      "end": 235.693,
+      "score": 0.776
+    },
+    {
+      "word": "perfectly.",
+      "start": 235.914,
+      "end": 236.554,
+      "score": 0.885
+    },
+    {
+      "word": "A",
+      "start": 237.114,
+      "end": 237.134,
+      "score": 1.0
+    },
+    {
+      "word": "wedding.",
+      "start": 237.214,
+      "end": 237.574,
+      "score": 0.876
+    },
+    {
+      "word": "A",
+      "start": 238.035,
+      "end": 238.075,
+      "score": 0.588
+    },
+    {
+      "word": "birth.",
+      "start": 238.135,
+      "end": 238.455,
+      "score": 0.743
+    },
+    {
+      "word": "A",
+      "start": 239.035,
+      "end": 239.055,
+      "score": 1.0
+    },
+    {
+      "word": "day",
+      "start": 239.135,
+      "end": 239.355,
+      "score": 0.751
+    },
+    {
+      "word": "when",
+      "start": 239.436,
+      "end": 239.596,
+      "score": 0.876
+    },
+    {
+      "word": "everything",
+      "start": 239.896,
+      "end": 240.336,
+      "score": 0.82
+    },
+    {
+      "word": "is",
+      "start": 240.396,
+      "end": 240.476,
+      "score": 0.936
+    },
+    {
+      "word": "right.",
+      "start": 240.576,
+      "end": 240.816,
+      "score": 0.896
+    },
+    {
+      "word": "And",
+      "start": 241.217,
+      "end": 241.317,
+      "score": 0.703
+    },
+    {
+      "word": "at",
+      "start": 241.357,
+      "end": 241.417,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 241.437,
+      "end": 241.537,
+      "score": 0.722
+    },
+    {
+      "word": "end",
+      "start": 241.597,
+      "end": 241.737,
+      "score": 0.722
+    },
+    {
+      "word": "of",
+      "start": 241.777,
+      "end": 241.837,
+      "score": 0.75
+    },
+    {
+      "word": "it,",
+      "start": 241.917,
+      "end": 241.997,
+      "score": 0.842
+    },
+    {
+      "word": "press",
+      "start": 242.337,
+      "end": 242.617,
+      "score": 0.754
+    },
+    {
+      "word": "the",
+      "start": 242.657,
+      "end": 242.737,
+      "score": 0.872
+    },
+    {
+      "word": "button",
+      "start": 242.777,
+      "end": 243.098,
+      "score": 0.836
+    },
+    {
+      "word": "and",
+      "start": 243.498,
+      "end": 243.598,
+      "score": 0.811
+    },
+    {
+      "word": "live",
+      "start": 243.698,
+      "end": 243.898,
+      "score": 0.902
+    },
+    {
+      "word": "it",
+      "start": 243.938,
+      "end": 243.998,
+      "score": 0.749
+    },
+    {
+      "word": "all",
+      "start": 244.258,
+      "end": 244.438,
+      "score": 0.764
+    },
+    {
+      "word": "over",
+      "start": 244.518,
+      "end": 244.719,
+      "score": 0.601
+    },
+    {
+      "word": "again.",
+      "start": 244.819,
+      "end": 245.039,
+      "score": 0.959
+    },
+    {
+      "word": "But",
+      "start": 245.659,
+      "end": 245.799,
+      "score": 0.871
+    },
+    {
+      "word": "maybe",
+      "start": 246.08,
+      "end": 246.34,
+      "score": 0.901
+    },
+    {
+      "word": "the",
+      "start": 246.381,
+      "end": 246.481,
+      "score": 0.699
+    },
+    {
+      "word": "real",
+      "start": 246.581,
+      "end": 246.801,
+      "score": 0.81
+    },
+    {
+      "word": "lesson",
+      "start": 246.861,
+      "end": 247.182,
+      "score": 0.838
+    },
+    {
+      "word": "is",
+      "start": 247.222,
+      "end": 247.302,
+      "score": 0.814
+    },
+    {
+      "word": "simpler.",
+      "start": 247.342,
+      "end": 247.783,
+      "score": 0.892
+    },
+    {
+      "word": "You",
+      "start": 248.244,
+      "end": 248.425,
+      "score": 0.941
+    },
+    {
+      "word": "already",
+      "start": 248.565,
+      "end": 248.905,
+      "score": 0.864
+    },
+    {
+      "word": "get",
+      "start": 248.966,
+      "end": 249.166,
+      "score": 0.788
+    },
+    {
+      "word": "something",
+      "start": 249.226,
+      "end": 249.567,
+      "score": 0.864
+    },
+    {
+      "word": "a",
+      "start": 249.607,
+      "end": 249.647,
+      "score": 0.536
+    },
+    {
+      "word": "lot",
+      "start": 249.727,
+      "end": 249.968,
+      "score": 0.727
+    },
+    {
+      "word": "like",
+      "start": 250.008,
+      "end": 250.168,
+      "score": 0.831
+    },
+    {
+      "word": "a",
+      "start": 250.208,
+      "end": 250.248,
+      "score": 0.5
+    },
+    {
+      "word": "rewind.",
+      "start": 250.308,
+      "end": 250.789,
+      "score": 0.938
+    },
+    {
+      "word": "It's",
+      "start": 251.29,
+      "end": 251.41,
+      "score": 0.862
+    },
+    {
+      "word": "called",
+      "start": 251.47,
+      "end": 251.811,
+      "score": 0.795
+    },
+    {
+      "word": "tomorrow.",
+      "start": 252.172,
+      "end": 252.733,
+      "score": 0.873
+    },
+    {
+      "word": "You",
+      "start": 253.234,
+      "end": 253.354,
+      "score": 0.999
+    },
+    {
+      "word": "can't",
+      "start": 253.434,
+      "end": 253.755,
+      "score": 0.712
+    },
+    {
+      "word": "undo",
+      "start": 253.895,
+      "end": 254.196,
+      "score": 0.857
+    },
+    {
+      "word": "today.",
+      "start": 254.276,
+      "end": 254.637,
+      "score": 0.731
+    },
+    {
+      "word": "But",
+      "start": 255.057,
+      "end": 255.198,
+      "score": 0.833
+    },
+    {
+      "word": "every",
+      "start": 255.358,
+      "end": 255.578,
+      "score": 0.846
+    },
+    {
+      "word": "morning,",
+      "start": 255.639,
+      "end": 255.999,
+      "score": 0.822
+    },
+    {
+      "word": "you",
+      "start": 256.32,
+      "end": 256.46,
+      "score": 0.925
+    },
+    {
+      "word": "get",
+      "start": 256.48,
+      "end": 256.6,
+      "score": 0.774
+    },
+    {
+      "word": "to",
+      "start": 256.64,
+      "end": 256.741,
+      "score": 0.645
+    },
+    {
+      "word": "wake",
+      "start": 256.821,
+      "end": 257.061,
+      "score": 0.883
+    },
+    {
+      "word": "up",
+      "start": 257.182,
+      "end": 257.262,
+      "score": 0.997
+    },
+    {
+      "word": "and",
+      "start": 257.542,
+      "end": 257.642,
+      "score": 0.672
+    },
+    {
+      "word": "try",
+      "start": 257.703,
+      "end": 257.963,
+      "score": 0.869
+    },
+    {
+      "word": "again.",
+      "start": 258.043,
+      "end": 258.304,
+      "score": 0.918
+    },
+    {
+      "word": "So",
+      "start": 258.985,
+      "end": 259.145,
+      "score": 0.875
+    },
+    {
+      "word": "here's",
+      "start": 259.386,
+      "end": 259.646,
+      "score": 0.664
+    },
+    {
+      "word": "my",
+      "start": 259.686,
+      "end": 259.787,
+      "score": 0.834
+    },
+    {
+      "word": "question",
+      "start": 259.827,
+      "end": 260.187,
+      "score": 0.688
+    },
+    {
+      "word": "for",
+      "start": 260.247,
+      "end": 260.408,
+      "score": 0.863
+    },
+    {
+      "word": "you.",
+      "start": 260.468,
+      "end": 260.588,
+      "score": 0.916
+    },
+    {
+      "word": "If",
+      "start": 261.089,
+      "end": 261.169,
+      "score": 0.768
+    },
+    {
+      "word": "you",
+      "start": 261.209,
+      "end": 261.37,
+      "score": 0.919
+    },
+    {
+      "word": "had",
+      "start": 261.41,
+      "end": 261.61,
+      "score": 0.687
+    },
+    {
+      "word": "one",
+      "start": 261.931,
+      "end": 262.051,
+      "score": 0.612
+    },
+    {
+      "word": "rewind,",
+      "start": 262.151,
+      "end": 262.712,
+      "score": 0.894
+    },
+    {
+      "word": "what",
+      "start": 263.113,
+      "end": 263.273,
+      "score": 0.756
+    },
+    {
+      "word": "day",
+      "start": 263.353,
+      "end": 263.534,
+      "score": 0.763
+    },
+    {
+      "word": "would",
+      "start": 263.574,
+      "end": 263.734,
+      "score": 0.801
+    },
+    {
+      "word": "you",
+      "start": 263.754,
+      "end": 263.854,
+      "score": 0.795
+    },
+    {
+      "word": "use",
+      "start": 263.975,
+      "end": 264.115,
+      "score": 0.745
+    },
+    {
+      "word": "it",
+      "start": 264.155,
+      "end": 264.195,
+      "score": 1.0
+    },
+    {
+      "word": "on?",
+      "start": 264.315,
+      "end": 264.416,
+      "score": 0.803
+    },
+    {
+      "word": "Tell",
+      "start": 264.896,
+      "end": 265.057,
+      "score": 0.808
+    },
+    {
+      "word": "me",
+      "start": 265.097,
+      "end": 265.157,
+      "score": 0.751
+    },
+    {
+      "word": "in",
+      "start": 265.197,
+      "end": 265.257,
+      "score": 0.748
+    },
+    {
+      "word": "the",
+      "start": 265.277,
+      "end": 265.357,
+      "score": 0.833
+    },
+    {
+      "word": "comments.",
+      "start": 265.397,
+      "end": 265.818,
+      "score": 0.928
+    },
+    {
+      "word": "And",
+      "start": 266.299,
+      "end": 266.399,
+      "score": 0.787
+    },
+    {
+      "word": "make",
+      "start": 266.46,
+      "end": 266.64,
+      "score": 0.864
+    },
+    {
+      "word": "sure",
+      "start": 266.7,
+      "end": 266.86,
+      "score": 0.876
+    },
+    {
+      "word": "you're",
+      "start": 266.9,
+      "end": 267.081,
+      "score": 0.761
+    },
+    {
+      "word": "subscribed.",
+      "start": 267.121,
+      "end": 267.722,
+      "score": 0.844
+    },
+    {
+      "word": "Because",
+      "start": 267.942,
+      "end": 268.183,
+      "score": 0.858
+    },
+    {
+      "word": "next",
+      "start": 268.283,
+      "end": 268.483,
+      "score": 0.771
+    },
+    {
+      "word": "time,",
+      "start": 268.544,
+      "end": 268.844,
+      "score": 0.768
+    },
+    {
+      "word": "we're",
+      "start": 269.125,
+      "end": 269.305,
+      "score": 0.899
+    },
+    {
+      "word": "going",
+      "start": 269.345,
+      "end": 269.586,
+      "score": 0.763
+    },
+    {
+      "word": "back",
+      "start": 269.646,
+      "end": 269.886,
+      "score": 0.896
+    },
+    {
+      "word": "a",
+      "start": 270.026,
+      "end": 270.087,
+      "score": 0.643
+    },
+    {
+      "word": "lot",
+      "start": 270.267,
+      "end": 270.527,
+      "score": 0.866
+    },
+    {
+      "word": "further",
+      "start": 270.608,
+      "end": 270.948,
+      "score": 0.815
+    },
+    {
+      "word": "than",
+      "start": 270.988,
+      "end": 271.129,
+      "score": 0.908
+    },
+    {
+      "word": "one",
+      "start": 271.249,
+      "end": 271.369,
+      "score": 0.689
+    },
+    {
+      "word": "day.",
+      "start": 271.429,
+      "end": 271.65,
+      "score": 0.913
+    }
+  ]
+}
